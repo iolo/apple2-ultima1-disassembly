@@ -4,6 +4,8 @@ This reconstruction targets the 143,360-byte ProDOS /U1 release in
 `org/ultima_i_rewrite.dsk`. The [verification report](docs/report.md) covers
 disk equality, source coverage, asset edits and emulator results separately.
 
+The [Korean edition](korean/README.md) includes build instructions, the [approved translation](korean/packet.md), screenshots and save compatibility checks.
+
 ## Build
 
 Run from the repository root with Python 3.10+ and ca65 and ld65 on PATH.

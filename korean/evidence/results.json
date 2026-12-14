@@ -1,0 +1,965 @@
+{
+  "disk": "f20ebc052d99ad50bf5294a3d96e869053ee79bb058908422918800a0793b2c4",
+  "scenes": {
+    "intro": [
+      "title",
+      50,
+      "로드 브리티시"
+    ],
+    "menu": [
+      "create",
+      35,
+      "새 인물 만들기"
+    ],
+    "attributes": [
+      "create",
+      37,
+      "남은 능력치 점수"
+    ],
+    "outdoors": [
+      "reload",
+      45,
+      "생명력"
+    ],
+    "shop": [
+      "shop",
+      63.7,
+      "악동 노만의 무기점"
+    ],
+    "king": [
+      "king",
+      63.7,
+      "떠나서 이곳을 찾게나"
+    ],
+    "dungeon": [
+      "walk",
+      72.2,
+      "지하층"
+    ],
+    "space": [
+      "space",
+      63,
+      "구역 탐색"
+    ],
+    "error": [
+      "error",
+      45,
+      "플레이어 디스크를 넣으시오"
+    ],
+    "recovery": [
+      "error",
+      51,
+      "남은 능력치 점수"
+    ],
+    "machine": [
+      "injected",
+      84,
+      "안에 들어서니"
+    ],
+    "ending": [
+      "injected",
+      136,
+      "은빛 번개가"
+    ],
+    "restart": [
+      "injected",
+      136.1,
+      "다시 시작하려면"
+    ]
+  },
+  "runs": {
+    "create": {
+      "events": [
+        "25",
+        "10:20",
+        "2:41",
+        "0.2:15",
+        "0.2:15",
+        "0.2:15",
+        "0.2:15",
+        "0.2:15",
+        "0.2:15",
+        "0.2:15",
+        "0.2:15",
+        "0.2:15",
+        "0.2:15",
+        "0.2:15",
+        "0.2:15",
+        "0.2:15",
+        "0.2:15",
+        "0.2:15",
+        "1:0a",
+        "0.2:15",
+        "0.2:15",
+        "0.2:15",
+        "0.2:15",
+        "0.2:15",
+        "0.2:15",
+        "0.2:15",
+        "0.2:15",
+        "0.2:15",
+        "0.2:15",
+        "0.2:15",
+        "0.2:15",
+        "0.2:15",
+        "0.2:15",
+        "0.2:15",
+        "1:20",
+        "1:41",
+        "1:41",
+        "1:41",
+        "1:55",
+        "1:0d",
+        "12:59",
+        "5:42"
+      ],
+      "checkpoints": {
+        "25": {
+          "main_ram": "58505ea5712d95f48cca9ab22304189f19b7fcf656f7a6142fcbe690b235170e",
+          "screens": "b86fe6022ec10bf925a4194dab46779507192e35b69de184c4f733195f2b0f65",
+          "player": "ea867570ac870e832268605cd094363a51c3cbc59898d45f58c01d2934e53a3c",
+          "xy": [
+            141,
+            9
+          ]
+        },
+        "35": {
+          "main_ram": "e0fb12c23b799a91ae4f820a465256cd0b97f5e795e00c1d8bff0709175d71c3",
+          "screens": "f579badfd15aec21ca4e1e956518bc05f895120912281e641174cb02bba4627f",
+          "player": "b7fe5d4b75124aec9415762b130757244da382ddb544cb2bb4f28dd2ccd10859",
+          "xy": [
+            143,
+            9
+          ]
+        },
+        "37": {
+          "main_ram": "deecafeeafeb39fc4e24655c40974953566551ecc0f2294d192578f17cf8c321",
+          "screens": "e8a4b01e3f258e6892f7c6645ca9438b82539c6fab974df0269275f5028fec19",
+          "player": "88b57ea438e475179590de294157cbf8997d82cabd0e09b9b97223cb8878ce88",
+          "xy": [
+            143,
+            9
+          ]
+        },
+        "44": {
+          "main_ram": "0c2f938dd76aad7e8a57232465c44ed63fa8412cb4bdc242f58265a8fd53131c",
+          "screens": "b4c7c22829171386a805ffb514e0dcd0ad39cbf1b07eaba02afb7f752bc09b8b",
+          "player": "c695e5e1701d54df382c934c9433ada50072bfca2582bc2cf23d412996479d7e",
+          "xy": [
+            143,
+            9
+          ]
+        },
+        "45": {
+          "main_ram": "3acc7e84668fd97b1cbc08e00c8d1a6e4e86705454b59eb4ddadaac4c34b30c9",
+          "screens": "7dca39814e9086eeb3a658476b94bc44bb51efc2a5f25fc44092147e3101b90a",
+          "player": "c695e5e1701d54df382c934c9433ada50072bfca2582bc2cf23d412996479d7e",
+          "xy": [
+            143,
+            9
+          ]
+        },
+        "48": {
+          "main_ram": "1d05e23480d26f9853ace980ef07b8da66c1b59376936a4e38f299bbc65740fb",
+          "screens": "86fe5b5a50b1121b3eaa606cadd4b4b315e9795c8f782ec9106903de7e6711e8",
+          "player": "6e94bd23ba8f257160e6a2f6efcc09dc975307f5d1d065da28e7317c1c11386f",
+          "xy": [
+            143,
+            9
+          ]
+        },
+        "50": {
+          "main_ram": "031807f6ed8b726b56f233e5a438e0978888deb2cd474727ba6c238d5ffeaa5c",
+          "screens": "aaed438b4a3d98a9e3a8ec56659322bcaffcf744b6276b31478f6ede288898ea",
+          "player": "821eb783314ce4c9369933bdcadb8a76cf66cba1662b095b10673ebd5e9a672a",
+          "xy": [
+            143,
+            9
+          ]
+        },
+        "62": {
+          "main_ram": "77d8e6927510c16c9422be971d1f0670ba62dc0c928d9df93ef2bdfcd5616a24",
+          "screens": "db1218475364dab38e64c81642275438600ee77e4f76c0e598d80e63966e6706",
+          "player": "821eb783314ce4c9369933bdcadb8a76cf66cba1662b095b10673ebd5e9a672a",
+          "xy": [
+            143,
+            9
+          ]
+        },
+        "67": {
+          "main_ram": "0fb3ab6b7ee8aabe2e024807b7cdd0b9e6620d7ec6979d324979c026b83e9efa",
+          "screens": "f4a2da1b0ad0217ea3adebab41712f55be0e4b1f00714eac2bf5d403398eefe9",
+          "player": "821eb783314ce4c9369933bdcadb8a76cf66cba1662b095b10673ebd5e9a672a",
+          "xy": [
+            39,
+            33
+          ]
+        }
+      },
+      "record": "821eb783314ce4c9369933bdcadb8a76cf66cba1662b095b10673ebd5e9a672a"
+    },
+    "title": {
+      "events": [
+        "30",
+        "10",
+        "10",
+        "10",
+        "10",
+        "10:20",
+        "10:42"
+      ],
+      "checkpoints": {
+        "30": {
+          "main_ram": "7636853d513c8b05596d762fe22ae7a0258018461183cb0515c99dc80d6746da",
+          "screens": "08751398d0c01f31fead740ca5c18bef5e48466a6f826e717b1e18be575c9971",
+          "player": "ea867570ac870e832268605cd094363a51c3cbc59898d45f58c01d2934e53a3c",
+          "xy": [
+            204,
+            9
+          ]
+        },
+        "40": {
+          "main_ram": "e85d254debe56eb9023ec6039694dbdd38cdb4d10e79676c0b676f6c743ce5b3",
+          "screens": "251078739e17bef867cd12e2e04ac9fbe37a4af3c31cce73096074a1b6b18b27",
+          "player": "ea867570ac870e832268605cd094363a51c3cbc59898d45f58c01d2934e53a3c",
+          "xy": [
+            61,
+            9
+          ]
+        },
+        "50": {
+          "main_ram": "c986bbf475edf318bc5a9080612e016887558383002c76c56bad92ed6efd96c7",
+          "screens": "4ab3d7b8e12119f44cf8be9b77a7f932c055ade3a9731a0fe89e86095f1338e8",
+          "player": "ea867570ac870e832268605cd094363a51c3cbc59898d45f58c01d2934e53a3c",
+          "xy": [
+            182,
+            9
+          ]
+        },
+        "60": {
+          "main_ram": "630e8debc87c483433067a3b2fef709a4f2c6a2b6d16cadfe6417719dc7d6aca",
+          "screens": "0878d5819e6a9dbdaa42c82c0929917d00cd8805f516bcb64bdbb547f3922f56",
+          "player": "ea867570ac870e832268605cd094363a51c3cbc59898d45f58c01d2934e53a3c",
+          "xy": [
+            37,
+            9
+          ]
+        },
+        "70": {
+          "main_ram": "293186eac3fad63fdfb1ea586009498e5f06f2d2de3b872ad60ae9827b456f47",
+          "screens": "9f596501b7d5b291ca132964b931f641b24d35d7411a86e350129ba5333ff77b",
+          "player": "ea867570ac870e832268605cd094363a51c3cbc59898d45f58c01d2934e53a3c",
+          "xy": [
+            143,
+            9
+          ]
+        },
+        "80": {
+          "main_ram": "f083cda2aec68039036bc23756cd23d69a41c6a90bd1a783cb3a993d615cef49",
+          "screens": "71f6a3fcdb95a462eec5c98ba6c9a5bc623a642d36cdc089f84792c737888d01",
+          "player": "b7fe5d4b75124aec9415762b130757244da382ddb544cb2bb4f28dd2ccd10859",
+          "xy": [
+            144,
+            9
+          ]
+        },
+        "90": {
+          "main_ram": "37eb3b3010c110bf82a475ab1a52017da73613105fd87ef5cc178f3ee7c31e18",
+          "screens": "6a77ef295176be94d7315d5d2599cc78dc2946c76666d901c3b5d07be9e34e29",
+          "player": "821eb783314ce4c9369933bdcadb8a76cf66cba1662b095b10673ebd5e9a672a",
+          "xy": [
+            39,
+            33
+          ]
+        }
+      },
+      "record": "821eb783314ce4c9369933bdcadb8a76cf66cba1662b095b10673ebd5e9a672a"
+    },
+    "save": {
+      "events": [
+        "25",
+        "10:20",
+        "10:42",
+        "1:15",
+        "10:51"
+      ],
+      "checkpoints": {
+        "45": {
+          "main_ram": "efd24dc24b2728abffb28e783ac8980a7ca591a46468891a29b714ecf28dc569",
+          "screens": "4bcc45c2740a8091af826a88fb9ba51292b933d75436675d8b192ed498c78c34",
+          "player": "821eb783314ce4c9369933bdcadb8a76cf66cba1662b095b10673ebd5e9a672a",
+          "xy": [
+            39,
+            33
+          ]
+        },
+        "46": {
+          "main_ram": "feb22a49ff4490e205cf640cfc301eef4679ccdfbbe97edf90ccb0be69fe83ee",
+          "screens": "237ac72f13ef482f0e6b95154d7f2caac1b729b4d14a583b7037552a944e9d83",
+          "player": "91928578f06a68760ff5de3bb1ef0f829f3859439fc785a0f20a6242ddf0a683",
+          "xy": [
+            40,
+            33
+          ]
+        },
+        "56": {
+          "main_ram": "6e6f1e2fdbb692a1f488d7d437b621a1c2da1c7065ecc7024f17b05d49729fcd",
+          "screens": "e10449378a0cc45b66d8831714210260920eb463fcd515e00908972749d8aa62",
+          "player": "5314fb95f34de0d7d44270b2086b9fc8a4555d60b2615303defc6334e03df6ad",
+          "xy": [
+            40,
+            33
+          ]
+        }
+      },
+      "record": "5314fb95f34de0d7d44270b2086b9fc8a4555d60b2615303defc6334e03df6ad"
+    },
+    "reload": {
+      "events": [
+        "25",
+        "10:20",
+        "10:42"
+      ],
+      "checkpoints": {
+        "45": {
+          "main_ram": "2a87da39ab9b914380f1294ff5c4f7aa00a5cacf54644636b87d91a7da3a7160",
+          "screens": "f4e2fde3d7e477f1b93c99212b17c1f7a2d39fcea7653dcae8f8275a930e5fd0",
+          "player": "5314fb95f34de0d7d44270b2086b9fc8a4555d60b2615303defc6334e03df6ad",
+          "xy": [
+            40,
+            33
+          ]
+        }
+      },
+      "record": "5314fb95f34de0d7d44270b2086b9fc8a4555d60b2615303defc6334e03df6ad"
+    },
+    "town": {
+      "events": [
+        "25",
+        "10:20",
+        "10:42",
+        "0.6:0b",
+        "0.6:08",
+        "0.6:08",
+        "0.6:08",
+        "0.6:08",
+        "0.6:08",
+        "0.6:08",
+        "0.6:08",
+        "0.6:08",
+        "0.6:08",
+        "0.6:08",
+        "10:45"
+      ],
+      "checkpoints": {
+        "61.6": {
+          "main_ram": "12dbaef6a5a1a83a6f7980f6142df405bcd56c716768bb40800202e64bb2ed9f",
+          "screens": "aa1d8d1c6a9429696f440150c526ec42af80cad6bedd09ea830f8b20a6cb94dc",
+          "player": "89922ea17a3c2ba437bc636d525f24030c5fe2ceda2f8231b61762d9e8464b8e",
+          "xy": [
+            19,
+            17
+          ]
+        }
+      },
+      "record": "821eb783314ce4c9369933bdcadb8a76cf66cba1662b095b10673ebd5e9a672a"
+    },
+    "castle": {
+      "events": [
+        "25",
+        "10:20",
+        "10:42",
+        "0.6:0b",
+        "0.6:0b",
+        "0.6:08",
+        "0.6:08",
+        "0.6:08",
+        "0.6:08",
+        "0.6:08",
+        "0.6:08",
+        "0.6:08",
+        "0.6:08",
+        "0.6:08",
+        "10:45"
+      ],
+      "checkpoints": {
+        "61.6": {
+          "main_ram": "e22d5c828c4562cbdb83de3f18f956058d2810400f4c6760c1e2bbecdc405aef",
+          "screens": "d3d0f5e4b92702fe7a1ddc22802f272bff39cc13cb630457c4b792401b538086",
+          "player": "623f32afb9ed247a32c6b0e7502af3026787be5da61621b69e2e4cc38c3923f7",
+          "xy": [
+            0,
+            9
+          ]
+        }
+      },
+      "record": "821eb783314ce4c9369933bdcadb8a76cf66cba1662b095b10673ebd5e9a672a"
+    },
+    "dungeon": {
+      "events": [
+        "25",
+        "10:20",
+        "10:42",
+        "0.6:0b",
+        "0.6:0b",
+        "0.6:0b",
+        "0.6:0b",
+        "0.6:0b",
+        "0.6:0b",
+        "0.6:0b",
+        "0.6:0b",
+        "0.6:0b",
+        "0.6:0b",
+        "0.6:0b",
+        "0.6:0b",
+        "0.6:0b",
+        "0.6:0b",
+        "0.6:0b",
+        "0.6:0b",
+        "0.6:0b",
+        "0.6:15",
+        "0.6:15",
+        "0.6:15",
+        "0.6:15",
+        "0.6:0b",
+        "12:45"
+      ],
+      "checkpoints": {
+        "70.2": {
+          "main_ram": "22cbd9b89b8c5bef95e92c3a1fdc8cda3e623a9a28360b14d7ea6c166f931edc",
+          "screens": "86a0c231f0a1b2966eb07bd973edb0e6fdbe176b3725d2bee2802b4a7b5241e5",
+          "player": "8aeadf0d648f49e2f6c172bdf735ae0576064620c705cf81d5b9ba3c7f22855e",
+          "xy": [
+            43,
+            15
+          ]
+        }
+      },
+      "record": "821eb783314ce4c9369933bdcadb8a76cf66cba1662b095b10673ebd5e9a672a"
+    },
+    "injected": {
+      "events": [
+        "25",
+        "10:20",
+        "10:42",
+        "12:@8",
+        "12:@20",
+        "15:@24",
+        "12:!9052",
+        "40",
+        "0.1:20"
+      ],
+      "checkpoints": {
+        "57": {
+          "main_ram": "0f1d331f252c2675d95fc69be168a9950a559ed7736870003402828e1a7b0c78",
+          "screens": "f794fad2e20e807fc6f364f1d192c5c9ba4fdcd01ae9745c6de13adbc7bf4b1e",
+          "player": "821eb783314ce4c9369933bdcadb8a76cf66cba1662b095b10673ebd5e9a672a",
+          "xy": [
+            39,
+            33
+          ]
+        },
+        "69": {
+          "main_ram": "68b28c7e14f657fb258c6f15f1e4b8ee998789b3c1b10eeba165969cd28e2c3f",
+          "screens": "b83540992020d819696c7ca738a7f4f8aa50f3d2630a01074faedb4735f12cc6",
+          "player": "821eb783314ce4c9369933bdcadb8a76cf66cba1662b095b10673ebd5e9a672a",
+          "xy": [
+            39,
+            33
+          ]
+        },
+        "84": {
+          "main_ram": "e30cb4373c1d0ece3ba931451a68438d663c9558fb8cd2a9522f201735be2f9a",
+          "screens": "96c8290d9318af8c43c47c1ece2e5cf9cdd8f646290c126b46388ef79fc9b2ca",
+          "player": "1b4925863b137ee73cb0d276bd3f7d8b95af744246f04361fc41f1ca7e96bfb6",
+          "xy": [
+            39,
+            33
+          ]
+        },
+        "96": {
+          "main_ram": "60f2ea15037667035eafb642af9a4e408decaccc4da7a35902d0501291443ba6",
+          "screens": "8ab816e7369133c115714a7b67aef88c342c12a6255873ecb4b7b9cc9d8d8e62",
+          "player": "6ebe7be941197f0214ac7d95f5f8f4fd466457dc9ab3009246f88c21bc67d03c",
+          "xy": [
+            255,
+            203
+          ]
+        },
+        "136": {
+          "main_ram": "699fd188c519e5bb1878c8602a09fed8f92bc298e09ae68a177aa816806c7331",
+          "screens": "38043badfc8068c72b4ca144a0b5cddfe9112acae89b1ea614bed82220fa603a",
+          "player": "1b4925863b137ee73cb0d276bd3f7d8b95af744246f04361fc41f1ca7e96bfb6",
+          "xy": [
+            255,
+            203
+          ]
+        },
+        "136.1": {
+          "main_ram": "9596026813140a837d9f1da5ff1cd72190d6fac527797ff3594061cd11e0d7ef",
+          "screens": "38043badfc8068c72b4ca144a0b5cddfe9112acae89b1ea614bed82220fa603a",
+          "player": "1b4925863b137ee73cb0d276bd3f7d8b95af744246f04361fc41f1ca7e96bfb6",
+          "xy": [
+            255,
+            203
+          ]
+        }
+      },
+      "record": "821eb783314ce4c9369933bdcadb8a76cf66cba1662b095b10673ebd5e9a672a"
+    },
+    "shop": {
+      "events": [
+        "25",
+        "10:20",
+        "10:42",
+        "0.6:0b",
+        "0.6:08",
+        "0.6:08",
+        "0.6:08",
+        "0.6:08",
+        "0.6:08",
+        "0.6:08",
+        "0.6:08",
+        "0.6:08",
+        "0.6:08",
+        "0.6:08",
+        "10:45",
+        "0.1:xy0e0e",
+        "1:54",
+        "1:42"
+      ],
+      "checkpoints": {
+        "61.6": {
+          "main_ram": "12dbaef6a5a1a83a6f7980f6142df405bcd56c716768bb40800202e64bb2ed9f",
+          "screens": "aa1d8d1c6a9429696f440150c526ec42af80cad6bedd09ea830f8b20a6cb94dc",
+          "player": "89922ea17a3c2ba437bc636d525f24030c5fe2ceda2f8231b61762d9e8464b8e",
+          "xy": [
+            19,
+            17
+          ]
+        },
+        "63.7": {
+          "main_ram": "60a47c1eeb454737f97fd9a28c98f178fb42f5820bbab4e24481fd596913d371",
+          "screens": "20bdc3ec22b8fab506f0233f43440c06a7f733b92859a5e67bfe634069a7469c",
+          "player": "89922ea17a3c2ba437bc636d525f24030c5fe2ceda2f8231b61762d9e8464b8e",
+          "xy": [
+            14,
+            14
+          ]
+        }
+      },
+      "record": "821eb783314ce4c9369933bdcadb8a76cf66cba1662b095b10673ebd5e9a672a"
+    },
+    "king": {
+      "events": [
+        "25",
+        "10:20",
+        "10:42",
+        "0.6:0b",
+        "0.6:0b",
+        "0.6:08",
+        "0.6:08",
+        "0.6:08",
+        "0.6:08",
+        "0.6:08",
+        "0.6:08",
+        "0.6:08",
+        "0.6:08",
+        "0.6:08",
+        "10:45",
+        "0.1:xy2106",
+        "1:54",
+        "1:53"
+      ],
+      "checkpoints": {
+        "61.6": {
+          "main_ram": "e22d5c828c4562cbdb83de3f18f956058d2810400f4c6760c1e2bbecdc405aef",
+          "screens": "d3d0f5e4b92702fe7a1ddc22802f272bff39cc13cb630457c4b792401b538086",
+          "player": "623f32afb9ed247a32c6b0e7502af3026787be5da61621b69e2e4cc38c3923f7",
+          "xy": [
+            0,
+            9
+          ]
+        },
+        "63.7": {
+          "main_ram": "7ddb4712abe0d39dd33969df119218f3b25409f04df7bb361ca9ff06db67aeb9",
+          "screens": "6f0d2e5cddef94f3d21c4f2faa0db75b4c28392feebb23f06fcb79282d81e792",
+          "player": "0ac0ff83792411c37a50307eabae02136291e779c18702fe5963d9b592b43ef5",
+          "xy": [
+            33,
+            6
+          ]
+        }
+      },
+      "record": "821eb783314ce4c9369933bdcadb8a76cf66cba1662b095b10673ebd5e9a672a"
+    },
+    "walk": {
+      "events": [
+        "25",
+        "10:20",
+        "10:42",
+        "0.6:0b",
+        "0.6:0b",
+        "0.6:0b",
+        "0.6:0b",
+        "0.6:0b",
+        "0.6:0b",
+        "0.6:0b",
+        "0.6:0b",
+        "0.6:0b",
+        "0.6:0b",
+        "0.6:0b",
+        "0.6:0b",
+        "0.6:0b",
+        "0.6:0b",
+        "0.6:0b",
+        "0.6:0b",
+        "0.6:0b",
+        "0.6:15",
+        "0.6:15",
+        "0.6:15",
+        "0.6:15",
+        "0.6:0b",
+        "12:45",
+        "1:15",
+        "1:0b"
+      ],
+      "checkpoints": {
+        "70.2": {
+          "main_ram": "22cbd9b89b8c5bef95e92c3a1fdc8cda3e623a9a28360b14d7ea6c166f931edc",
+          "screens": "86a0c231f0a1b2966eb07bd973edb0e6fdbe176b3725d2bee2802b4a7b5241e5",
+          "player": "8aeadf0d648f49e2f6c172bdf735ae0576064620c705cf81d5b9ba3c7f22855e",
+          "xy": [
+            43,
+            15
+          ]
+        },
+        "71.2": {
+          "main_ram": "36a32798486f01c2c9e3e6105f479aba80f6bd0061107ebb2550339e1775a325",
+          "screens": "9114438017af82c14b72713ec0900784203f2f6ad603e40d9e201ccce25aeff5",
+          "player": "8aeadf0d648f49e2f6c172bdf735ae0576064620c705cf81d5b9ba3c7f22855e",
+          "xy": [
+            43,
+            15
+          ]
+        },
+        "72.2": {
+          "main_ram": "7b1355adfb11e0e4fe0196209f4c95d2dd48573ae8043b6c2ee01be5170e875b",
+          "screens": "7300fd383f3ef12a63bd5c725407d6d99f251a6885906e5a31c544f6ac8dffd2",
+          "player": "bcd03683c0b59032bb0917240c9fb486f7c90b262ba4e02eaad0c711327f3a26",
+          "xy": [
+            43,
+            15
+          ]
+        }
+      },
+      "record": "821eb783314ce4c9369933bdcadb8a76cf66cba1662b095b10673ebd5e9a672a"
+    },
+    "space": {
+      "events": [
+        "25",
+        "10:20",
+        "10:42",
+        "0:shuttle",
+        "12:@20",
+        "3:20",
+        "3:49"
+      ],
+      "checkpoints": {
+        "45": {
+          "main_ram": "ef260dc8ba3b35b321751c2ed9ef3c314b969ca427b65985e06bd2ad64d7b725",
+          "screens": "4bcc45c2740a8091af826a88fb9ba51292b933d75436675d8b192ed498c78c34",
+          "player": "e6df12d61b249ea4ab3ea5b5b852f16b2c9cfdce279b50fb05048e7982e4bbaa",
+          "xy": [
+            39,
+            33
+          ]
+        },
+        "60": {
+          "main_ram": "d6f5116e8e8fbec221bd25834e9c33bd5130a0b8465fb37cb4a98de0a00607bb",
+          "screens": "786f5d8b17117cf7d20e7fa1f74b106440217b2f398dc5fbe658d9d667d9ecd7",
+          "player": "e6df12d61b249ea4ab3ea5b5b852f16b2c9cfdce279b50fb05048e7982e4bbaa",
+          "xy": [
+            5,
+            5
+          ]
+        },
+        "63": {
+          "main_ram": "b6bcfc2ae998502705677fcc9b8c5364067d70f3588bae77fb4177f8f3f397bb",
+          "screens": "5655febb09caf4c99a6c2c1a512a4603f8c9a05748d558b6494b05d66e51a171",
+          "player": "ea6d1346dcebe1f7f7674691991b37f9d61b391a430d96e49a83b7af23811adf",
+          "xy": [
+            5,
+            5
+          ]
+        }
+      },
+      "record": "821eb783314ce4c9369933bdcadb8a76cf66cba1662b095b10673ebd5e9a672a"
+    },
+    "hit": {
+      "events": [
+        "25",
+        "10:20",
+        "10:42",
+        "7:@4"
+      ],
+      "checkpoints": {
+        "45": {
+          "main_ram": "efd24dc24b2728abffb28e783ac8980a7ca591a46468891a29b714ecf28dc569",
+          "screens": "4bcc45c2740a8091af826a88fb9ba51292b933d75436675d8b192ed498c78c34",
+          "player": "821eb783314ce4c9369933bdcadb8a76cf66cba1662b095b10673ebd5e9a672a",
+          "xy": [
+            39,
+            33
+          ]
+        },
+        "52": {
+          "main_ram": "572c89f35039485ff27c5234ea7ea44f529dae68f77f26e1d8a7bfeaa3b2032b",
+          "screens": "2f27dafc05ce54e3845fb058755fe248309719f94579ff9f5f7fb2617d644f74",
+          "player": "821eb783314ce4c9369933bdcadb8a76cf66cba1662b095b10673ebd5e9a672a",
+          "xy": [
+            39,
+            33
+          ]
+        }
+      },
+      "record": "821eb783314ce4c9369933bdcadb8a76cf66cba1662b095b10673ebd5e9a672a"
+    },
+    "error": {
+      "events": [
+        "25",
+        "10:20",
+        "10:42",
+        "3:20",
+        "3:41"
+      ],
+      "checkpoints": {
+        "45": {
+          "main_ram": "c2b91379f1f915d675b361a6ba19c07f38289ce306c3395bbb91b5b436af81dd",
+          "screens": "ab1c3af2f385cb57be6359d1e56a74278fb4b1b0b954b3a7f6062b0cb73122fd",
+          "player": "b7fe5d4b75124aec9415762b130757244da382ddb544cb2bb4f28dd2ccd10859",
+          "xy": [
+            143,
+            9
+          ]
+        },
+        "51": {
+          "main_ram": "bbe935b7a5ddafa96d2aaf1cd9732d782cfaa1340ecbd0c118702c2c4d80f672",
+          "screens": "e8a4b01e3f258e6892f7c6645ca9438b82539c6fab974df0269275f5028fec19",
+          "player": "88b57ea438e475179590de294157cbf8997d82cabd0e09b9b97223cb8878ce88",
+          "xy": [
+            143,
+            9
+          ]
+        }
+      }
+    },
+    "english_create": {
+      "events": [
+        "25",
+        "10:20",
+        "2:41",
+        "0.2:15",
+        "0.2:15",
+        "0.2:15",
+        "0.2:15",
+        "0.2:15",
+        "0.2:15",
+        "0.2:15",
+        "0.2:15",
+        "0.2:15",
+        "0.2:15",
+        "0.2:15",
+        "0.2:15",
+        "0.2:15",
+        "0.2:15",
+        "0.2:15",
+        "1:0a",
+        "0.2:15",
+        "0.2:15",
+        "0.2:15",
+        "0.2:15",
+        "0.2:15",
+        "0.2:15",
+        "0.2:15",
+        "0.2:15",
+        "0.2:15",
+        "0.2:15",
+        "0.2:15",
+        "0.2:15",
+        "0.2:15",
+        "0.2:15",
+        "0.2:15",
+        "1:20",
+        "1:41",
+        "1:41",
+        "1:41",
+        "1:55",
+        "1:0d",
+        "12:59",
+        "5:42"
+      ],
+      "checkpoints": {
+        "25": {
+          "main_ram": "952e37d4c9928b4ddb706813eff51dc1041b546e1b928544d1e4bba9d6199853",
+          "screens": "1d4b75715a562fc2709d6666a957d94138186b77c5cbc32e5cda144843ffcf4d",
+          "player": "ea867570ac870e832268605cd094363a51c3cbc59898d45f58c01d2934e53a3c",
+          "xy": [
+            141,
+            9
+          ]
+        },
+        "35": {
+          "main_ram": "9ccf50fa137ff2c080126b244c944248d48f8713126a1812b05b0e3e79350f53",
+          "screens": "c491f2a7098fe74f7882b6ee99978aa0a501fe11650f7e26a490971934f9d2fb",
+          "player": "b7fe5d4b75124aec9415762b130757244da382ddb544cb2bb4f28dd2ccd10859",
+          "xy": [
+            143,
+            9
+          ]
+        },
+        "37": {
+          "main_ram": "7cecef47fa6e5ed8b50a3b7d3747a1743840b6fb8473c0fa42bb4b68ed1ba104",
+          "screens": "715aff0a8322e9b9116dcf6f332a141016b6dc200a5064c91fb826b4085d5924",
+          "player": "88b57ea438e475179590de294157cbf8997d82cabd0e09b9b97223cb8878ce88",
+          "xy": [
+            143,
+            9
+          ]
+        },
+        "44": {
+          "main_ram": "1ee9996a36cf3f53f03da800a326bbe5b882419bee8be43189b25b8d71f47056",
+          "screens": "e1ab8ceb8e665a26c9381b9a9ffbe4deac84100a99c229e15ec9ad529c9dcd81",
+          "player": "c695e5e1701d54df382c934c9433ada50072bfca2582bc2cf23d412996479d7e",
+          "xy": [
+            143,
+            9
+          ]
+        },
+        "45": {
+          "main_ram": "9a685f90f9cb58f6620972a292cc2fe4b5f8c468bdf2a0927060a920cbccc0ab",
+          "screens": "3b93a4f9d0a5a5e795d0c8273137004eaebf55fd92d3ba9e40d57df19fc8b99c",
+          "player": "c695e5e1701d54df382c934c9433ada50072bfca2582bc2cf23d412996479d7e",
+          "xy": [
+            143,
+            9
+          ]
+        },
+        "48": {
+          "main_ram": "c58a7c560d45ea3ede563fc487997c0724836d27a00721b5b26539b173fe4129",
+          "screens": "e1ef03ff80ac11d95f2e435ab55ef91130fe542a667d6d502147e043a396657b",
+          "player": "810e9489a16d80491bc4c4e19c060edc456528c3cfb50985d712284465e9c293",
+          "xy": [
+            143,
+            9
+          ]
+        },
+        "50": {
+          "main_ram": "f08b45becb8f7c63d5592734b8fc224fc52f48fa330075b6f239e74f092f0925",
+          "screens": "c8b351c166276b39595bc2f2922e9864dc1cf1de307cc0218d69f9d681823673",
+          "player": "682cf8353f532273419a05c87253f4719f3831a1682eed3583168659c1bc2757",
+          "xy": [
+            143,
+            9
+          ]
+        },
+        "62": {
+          "main_ram": "7e4e43427b1976f29a7d37aa8c8b7023ecaee77d994d4b3640f0eeab050cdb49",
+          "screens": "1f6fcfb171e177191406033c882e54a0ca111516217ef120982378b1ed85c986",
+          "player": "682cf8353f532273419a05c87253f4719f3831a1682eed3583168659c1bc2757",
+          "xy": [
+            143,
+            9
+          ]
+        },
+        "67": {
+          "main_ram": "07e36f61ae2f90d6cccfafc47b6b04f1a9cb53fc9249c178252834033d3b7e84",
+          "screens": "61e5fca58870a2aa48e1758aea9f01d5a5da65b9180981ff9c198f9628d22ec2",
+          "player": "682cf8353f532273419a05c87253f4719f3831a1682eed3583168659c1bc2757",
+          "xy": [
+            39,
+            33
+          ]
+        }
+      },
+      "record": "682cf8353f532273419a05c87253f4719f3831a1682eed3583168659c1bc2757"
+    },
+    "english_save": {
+      "events": [
+        "25",
+        "10:20",
+        "10:42",
+        "1:15",
+        "10:51"
+      ],
+      "checkpoints": {
+        "45": {
+          "main_ram": "a67c1464dfb0e12d66708163c34bbf41a3d46b180011e5117763b696c90d922d",
+          "screens": "da6f3f486a2c14797e2858c054f32f83acdb4e96822b7791460cc62c5e2767ec",
+          "player": "682cf8353f532273419a05c87253f4719f3831a1682eed3583168659c1bc2757",
+          "xy": [
+            39,
+            33
+          ]
+        },
+        "46": {
+          "main_ram": "40ef8349bf7e95bc3812aeb822a244ed3d3c20875f2471a1af91e90ee14689b3",
+          "screens": "b20ccc5427db23af0d993b8d2a7c16123a6dd318584e8a17ee5c114aae553746",
+          "player": "4d853f14f16d8bc3ffff0e7168efcce55ff9a5e481718e0fd98da40eb676ba58",
+          "xy": [
+            40,
+            33
+          ]
+        },
+        "56": {
+          "main_ram": "33a9996e13784ce6e1017bfdd60e25050586a0fefbea2f706bbcb02e6c849c14",
+          "screens": "eb0211e89a03d756821e9fadc001650cfc3d86b70d509eada73edc77b8ccc4e2",
+          "player": "244ef5d38bc5052f47c4802b0c7e5249ae61356821f33547b1f04c20a2dd1a6b",
+          "xy": [
+            40,
+            33
+          ]
+        }
+      },
+      "record": "244ef5d38bc5052f47c4802b0c7e5249ae61356821f33547b1f04c20a2dd1a6b"
+    },
+    "en_to_ko": {
+      "events": [
+        "25",
+        "10:20",
+        "10:42"
+      ],
+      "checkpoints": {
+        "45": {
+          "main_ram": "3b94432d94dba362eaa4a75bc2e2e5a57c04ce65a8c7948c48412c7ee8fa3aab",
+          "screens": "f4e2fde3d7e477f1b93c99212b17c1f7a2d39fcea7653dcae8f8275a930e5fd0",
+          "player": "244ef5d38bc5052f47c4802b0c7e5249ae61356821f33547b1f04c20a2dd1a6b",
+          "xy": [
+            40,
+            33
+          ]
+        }
+      },
+      "record": "244ef5d38bc5052f47c4802b0c7e5249ae61356821f33547b1f04c20a2dd1a6b"
+    },
+    "ko_to_en": {
+      "events": [
+        "25",
+        "10:20",
+        "10:42"
+      ],
+      "checkpoints": {
+        "45": {
+          "main_ram": "7fc76c5e8c30b10b0389f1e527b73eb4f3dfac977d27e54785f869ae45f36df1",
+          "screens": "1ee1ab9354aac50662d305a440c9ae104b225db30222c4070f282e4c6344e752",
+          "player": "5314fb95f34de0d7d44270b2086b9fc8a4555d60b2615303defc6334e03df6ad",
+          "xy": [
+            40,
+            33
+          ]
+        }
+      },
+      "record": "5314fb95f34de0d7d44270b2086b9fc8a4555d60b2615303defc6334e03df6ad"
+    }
+  }
+}

@@ -41,7 +41,7 @@ def blocks(data):
     return b"".join(data[sector(i) : sector(i) + 256] for i in range(560))
 
 
-def parse(raw):
+def parse(raw, *, expected_free=21):
     files = {}
     owners = ["free"] * 280
 
@@ -84,7 +84,7 @@ def parse(raw):
                 blocks=chain,
                 sha256=digest(payload),
             )
-    if len(files) != 16 or owners.count("free") != 21:
+    if len(files) != 16 or owners.count("free") != expected_free:
         raise ValueError("Unexpected catalog")
     for i, owner in enumerate(owners):
         if bool(bitmap[i // 8] & (128 >> (i % 8))) != (owner == "free"):

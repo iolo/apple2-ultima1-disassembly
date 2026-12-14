@@ -1,0 +1,778 @@
+{"id":"CAS.court.000","ko":"왕"}
+{"id":"CAS.court.001","ko":"상인"}
+{"id":"CAS.court.002","ko":"공주"}
+{"id":"CAS.court.003","ko":"경비병"}
+{"id":"CAS.court.004","ko":"광대"}
+{"id":"CAS.court.005","ko":"술집 아가씨"}
+{"id":"CAS.court.006","ko":" 카산드라"}
+{"id":"CAS.court.007","ko":"   마샤"}
+{"id":"CAS.court.008","ko":"   도나"}
+{"id":"CAS.court.009","ko":"  멜리사"}
+{"id":"CAS.court.010","ko":"    베스"}
+{"id":"CAS.court.011","ko":"    로리"}
+{"id":"CAS.court.012","ko":"   줄리아"}
+{"id":"CAS.court.013","ko":"   다이앤"}
+{"id":"MI.U1.creatures.006","ko":"네스 괴물"}
+{"id":"MI.U1.creatures.007","ko":"대왕오징어"}
+{"id":"MI.U1.creatures.008","ko":"용거북"}
+{"id":"MI.U1.creatures.009","ko":"해적선"}
+{"id":"MI.U1.creatures.010","ko":"강도"}
+{"id":"MI.U1.creatures.011","ko":"곰"}
+{"id":"MI.U1.creatures.012","ko":"숨은 궁수"}
+{"id":"MI.U1.creatures.013","ko":"흑기사"}
+{"id":"MI.U1.creatures.014","ko":"사악한 나무 정령"}
+{"id":"MI.U1.creatures.015","ko":"도적"}
+{"id":"MI.U1.creatures.016","ko":"오크"}
+{"id":"MI.U1.creatures.017","ko":"기사"}
+{"id":"MI.U1.creatures.018","ko":"강령술사"}
+{"id":"MI.U1.creatures.019","ko":"사악한 순찰자"}
+{"id":"MI.U1.creatures.020","ko":"떠도는 흑마법사"}
+{"id":"MI.U1.creatures.021","ko":"순찰자"}
+{"id":"MI.U1.creatures.022","ko":"해골"}
+{"id":"MI.U1.creatures.023","ko":"도적"}
+{"id":"MI.U1.creatures.024","ko":"거대 쥐"}
+{"id":"MI.U1.creatures.025","ko":"박쥐"}
+{"id":"MI.U1.creatures.026","ko":"거대 거미"}
+{"id":"MI.U1.creatures.027","ko":"독사"}
+{"id":"MI.U1.creatures.028","ko":"오크"}
+{"id":"MI.U1.creatures.029","ko":"키클롭스"}
+{"id":"MI.U1.creatures.030","ko":"젤라틴 큐브"}
+{"id":"MI.U1.creatures.031","ko":"에틴"}
+{"id":"MI.U1.creatures.032","ko":"미믹"}
+{"id":"MI.U1.creatures.033","ko":"도마뱀인간"}
+{"id":"MI.U1.creatures.034","ko":"미노타우로스"}
+{"id":"MI.U1.creatures.035","ko":"시체 덩굴"}
+{"id":"MI.U1.creatures.036","ko":"휘감는 덩굴"}
+{"id":"MI.U1.creatures.037","ko":"그렘린"}
+{"id":"MI.U1.creatures.038","ko":"떠도는 눈"}
+{"id":"MI.U1.creatures.039","ko":"망령"}
+{"id":"MI.U1.creatures.040","ko":"리치"}
+{"id":"MI.U1.creatures.041","ko":"투명 추적자"}
+{"id":"MI.U1.creatures.042","ko":"정신 채찍꾼"}
+{"id":"MI.U1.creatures.043","ko":"존"}
+{"id":"MI.U1.creatures.044","ko":"악마"}
+{"id":"MI.U1.creatures.045","ko":"발론"}
+{"id":"MI.U1.creatures.046","ko":"로드 브리티시"}
+{"id":"MI.U1.creatures.047","ko":"봉건 영주들"}
+{"id":"MI.U1.creatures.048","ko":"미지의 어둠"}
+{"id":"MI.U1.creatures.049","ko":"위험과 절망"}
+{"id":"DNG.dungeon_words.000","ko":"전진"}
+{"id":"DNG.dungeon_words.001","ko":"뒤로 돌기"}
+{"id":"DNG.dungeon_words.002","ko":"우회전"}
+{"id":"DNG.dungeon_words.003","ko":"좌회전"}
+{"id":"DNG.dungeon_words.004","ko":"\"아페르투스!\""}
+{"id":"DNG.dungeon_words.005","ko":"\"페쿠니아!\""}
+{"id":"DNG.dungeon_words.006","ko":"\"바스토!\""}
+{"id":"DNG.dungeon_words.007","ko":"\"누도!\""}
+{"id":"DNG.dungeon_words.008","ko":"\"인페루스\""}
+{"id":"DNG.dungeon_words.009","ko":"\"아스켄도\""}
+{"id":"DNG.dungeon_words.010","ko":"\"두키스 에두코!\""}
+{"id":"DNG.dungeon_words.011","ko":"\"스트룩시!\""}
+{"id":"DNG.dungeon_words.012","ko":"\"델리오!\""}
+{"id":"DNG.dungeon_words.013","ko":"\"인테르피키오!\""}
+{"id":"MI.U1.places.000","ko":"로드 브리티시 성"}
+{"id":"MI.U1.places.001","ko":"잃어버린 왕의 성"}
+{"id":"MI.U1.places.002","ko":"지식의 탑"}
+{"id":"MI.U1.places.003","ko":"수호의 기둥"}
+{"id":"MI.U1.places.004","ko":"페리니아 지하 미궁"}
+{"id":"MI.U1.places.005","ko":"잃어버린 동굴"}
+{"id":"MI.U1.places.006","ko":"드래시산 광산"}
+{"id":"MI.U1.places.007","ko":"드래시산 광산 II"}
+{"id":"MI.U1.places.008","ko":"몬데인의 지옥문"}
+{"id":"MI.U1.places.009","ko":"부정한 구덩이"}
+{"id":"MI.U1.places.010","ko":"의심의 미궁"}
+{"id":"MI.U1.places.011","ko":"몬토르 지하 미궁"}
+{"id":"MI.U1.places.012","ko":"죽음의 각성"}
+{"id":"MI.U1.places.013","ko":"브리튼"}
+{"id":"MI.U1.places.014","ko":"문"}
+{"id":"MI.U1.places.015","ko":"폰"}
+{"id":"MI.U1.places.016","ko":"포스"}
+{"id":"MI.U1.places.017","ko":"몬토르"}
+{"id":"MI.U1.places.018","ko":"유"}
+{"id":"MI.U1.places.019","ko":"튠"}
+{"id":"MI.U1.places.020","ko":"그레이"}
+{"id":"MI.U1.places.021","ko":"바라타리아 성"}
+{"id":"MI.U1.places.022","ko":"론돌린 성"}
+{"id":"MI.U1.places.023","ko":"오지만디아스의 기둥"}
+{"id":"MI.U1.places.024","ko":"아르고 원정대의 기둥"}
+{"id":"MI.U1.places.025","ko":"전갈 굴"}
+{"id":"MI.U1.places.026","ko":"야만의 땅"}
+{"id":"MI.U1.places.027","ko":"하피의 공포"}
+{"id":"MI.U1.places.028","ko":"하피의 공포 II"}
+{"id":"MI.U1.places.029","ko":"아드바리의 굴"}
+{"id":"MI.U1.places.030","ko":"미로"}
+{"id":"MI.U1.places.031","ko":"고르곤의 굴"}
+{"id":"MI.U1.places.032","ko":"헤라클레스가 죽은 곳"}
+{"id":"MI.U1.places.033","ko":"죽은 전사의 싸움"}
+{"id":"MI.U1.places.034","ko":"아널드"}
+{"id":"MI.U1.places.035","ko":"린다"}
+{"id":"MI.U1.places.036","ko":"헬렌"}
+{"id":"MI.U1.places.037","ko":"오언"}
+{"id":"MI.U1.places.038","ko":"존"}
+{"id":"MI.U1.places.039","ko":"제리"}
+{"id":"MI.U1.places.040","ko":"울프"}
+{"id":"MI.U1.places.041","ko":"스네이크"}
+{"id":"MI.U1.places.042","ko":"올림포스 성"}
+{"id":"MI.U1.places.043","ko":"흑룡의 성"}
+{"id":"MI.U1.places.044","ko":"표지판"}
+{"id":"MI.U1.places.045","ko":"남쪽 표지판"}
+{"id":"MI.U1.places.046","ko":"쇠를 비트는 자"}
+{"id":"MI.U1.places.047","ko":"트롤 굴"}
+{"id":"MI.U1.places.048","ko":"독사의 구덩이"}
+{"id":"MI.U1.places.049","ko":"독사의 구덩이 II"}
+{"id":"MI.U1.places.050","ko":"죽음의 길드"}
+{"id":"MI.U1.places.051","ko":"종말..."}
+{"id":"MI.U1.places.052","ko":"파멸의 발소리"}
+{"id":"MI.U1.places.053","ko":"긴 죽음"}
+{"id":"MI.U1.places.054","ko":"느린 죽음"}
+{"id":"MI.U1.places.055","ko":"나소"}
+{"id":"MI.U1.places.056","ko":"맑은 석호"}
+{"id":"MI.U1.places.057","ko":"스타우트"}
+{"id":"MI.U1.places.058","ko":"건틀릿"}
+{"id":"MI.U1.places.059","ko":"상상"}
+{"id":"MI.U1.places.060","ko":"사색"}
+{"id":"MI.U1.places.061","ko":"부"}
+{"id":"MI.U1.places.062","ko":"빈곤"}
+{"id":"MI.U1.places.063","ko":"백룡의 성"}
+{"id":"MI.U1.places.064","ko":"샤미노 성"}
+{"id":"MI.U1.places.065","ko":"길 잃은 영혼의 무덤"}
+{"id":"MI.U1.places.066","ko":"동쪽 표지판"}
+{"id":"MI.U1.places.067","ko":"등뼈 분쇄자"}
+{"id":"MI.U1.places.068","ko":"공짜 죽음의 굴"}
+{"id":"MI.U1.places.069","ko":"죽은 고양이의 삶"}
+{"id":"MI.U1.places.070","ko":"죽은 고양이의 삶 II"}
+{"id":"MI.U1.places.071","ko":"섬뜩한 모험"}
+{"id":"MI.U1.places.072","ko":"두개골 분쇄자"}
+{"id":"MI.U1.places.073","ko":"죽은 자의 행진"}
+{"id":"MI.U1.places.074","ko":"파멸의 미궁"}
+{"id":"MI.U1.places.075","ko":"하데스로 가는 굴"}
+{"id":"MI.U1.places.076","ko":"골랩"}
+{"id":"MI.U1.places.077","ko":"덱스트론"}
+{"id":"MI.U1.places.078","ko":"매직"}
+{"id":"MI.U1.places.079","ko":"휠러"}
+{"id":"MI.U1.places.080","ko":"불도저"}
+{"id":"MI.U1.places.081","ko":"형제"}
+{"id":"MI.U1.places.082","ko":"거북"}
+{"id":"MI.U1.places.083","ko":"잃어버린 벗들"}
+{"id":"TWN.shops.000","ko":"슈퍼두퍼 운송 회사"}
+{"id":"TWN.shops.001","ko":" 말과 마차 운송사"}
+{"id":"TWN.shops.002","ko":" 믿음직한 운송{indent}{space:12}상점"}
+{"id":"TWN.shops.003","ko":"{space:6}일류 운송"}
+{"id":"TWN.shops.004","ko":"{space:4}편안한 여행 운송사"}
+{"id":"TWN.shops.005","ko":"오케이 신품 중고 탈것"}
+{"id":"TWN.shops.006","ko":"{space:10}꾀돌이 샘의 가게"}
+{"id":"TWN.shops.007","ko":"  탈것 전문점"}
+{"id":"TWN.shops.008","ko":"{space:9}바르그 술집"}
+{"id":"TWN.shops.009","ko":"{space:7}오래된 동네 술집"}
+{"id":"TWN.shops.010","ko":"{space:8}캣 박사의 소굴"}
+{"id":"TWN.shops.011","ko":"{space:6}데이브의 거품 맥주집"}
+{"id":"TWN.shops.012","ko":"{space:3}도살된 어린양 여관"}
+{"id":"TWN.shops.013","ko":"{space:5}푸른 멧돼지 주점"}
+{"id":"TWN.shops.014","ko":"{space:9}열린 술통"}
+{"id":"TWN.shops.015","ko":"{space:7}흐르는 술꼭지"}
+{"id":"TWN.shops.016","ko":" 미치광이 채드의 마법 상점"}
+{"id":"TWN.shops.017","ko":"{space:7}신비의 멜린다"}
+{"id":"TWN.shops.018","ko":"{space:8}힘의 언어"}
+{"id":"TWN.shops.019","ko":"영매 샘의 마법 백화점"}
+{"id":"TWN.shops.020","ko":"{space:3}연금술사의 공방"}
+{"id":"TWN.shops.021","ko":"{space:7}수정구"}
+{"id":"TWN.shops.022","ko":"{space:6}약초와 물약"}
+{"id":"TWN.shops.023","ko":"{space:5}풀려난 주문"}
+{"id":"TWN.shops.024","ko":"  엘드릭 드 샤르보뇌 경의{indent}{space:5}갑옷 상점"}
+{"id":"TWN.shops.025","ko":"{space:8}맥스의 무기고"}
+{"id":"TWN.shops.026","ko":"{space:8}강철 주먹"}
+{"id":"TWN.shops.027","ko":"{space:5}망치와 모루"}
+{"id":"TWN.shops.028","ko":"무한 방어 전문점"}
+{"id":"TWN.shops.029","ko":"{space:8}갑옷 창고"}
+{"id":"TWN.shops.030","ko":"{space:5}방호 용품점"}
+{"id":"TWN.shops.031","ko":"{space:5}맞춤 갑옷 공방"}
+{"id":"TWN.shops.032","ko":"{space:3}악동 노만의 무기점"}
+{"id":"TWN.shops.033","ko":"{space:6}담금질한 강철"}
+{"id":"TWN.shops.034","ko":"{space:7}면도날"}
+{"id":"TWN.shops.035","ko":"{space:6}빛나는 칼자루"}
+{"id":"TWN.shops.036","ko":"{space:7}피 묻은 칼날"}
+{"id":"TWN.shops.037","ko":"{space:8}결투 상점"}
+{"id":"TWN.shops.038","ko":"{space:7}무기 보급소"}
+{"id":"TWN.shops.039","ko":"{space:5}차가운 강철 공방"}
+{"id":"TWN.shops.040","ko":"{space:3}작은 카렐리야의 핀란드{indent}{space:11}식료품점"}
+{"id":"TWN.shops.041","ko":"{space:4}모험가 보급소"}
+{"id":"TWN.shops.042","ko":"{space:8}갈색 봉지"}
+{"id":"TWN.shops.043","ko":"{space:10}시장"}
+{"id":"TWN.shops.044","ko":"{space:4}신선 식품 시장"}
+{"id":"TWN.shops.045","ko":"{space:6}무한 식량"}
+{"id":"TWN.shops.046","ko":"{space:4}신속 신선 식품점"}
+{"id":"TWN.shops.047","ko":"{space:3}탐험 식량 보급소"}
+{"id":"OUT.signs.000","ko":"바다 위에 있다"}
+{"id":"OUT.signs.001","ko":"현재 위치{indent}영토: "}
+{"id":"OUT.signs.002","ko":"숲속에 있다"}
+{"id":"OUT.signs.003","ko":"물 위는 걸을 수 없다!"}
+{"id":"OUT.signs.004","ko":"산을 넘을 수 없다!"}
+{"id":"OUT.signs.005","ko":"비행차로 숲을 통과할 수 없다!"}
+{"id":"OUT.signs.006","ko":"에는 물이 제격이다!"}
+{"id":"OUT.signs.007","ko":"{indent}{indent}{indent}{space:7}표지판에 적혀 있다.{indent}{indent}{space:4}\"동쪽으로 가려면 동쪽으로!\""}
+{"id":"OUT.signs.008","ko":"{indent}{indent}{indent}{space:5}비석에 새겨져 있다.{indent}{indent}{space:9}\"패자에게 화 있으라\""}
+{"id":"OUT.signs.009","ko":"{indent}{indent}{indent}{space:7}표지판에 적혀 있다.{indent}{indent}{space:6}\"모든 것은 변한다!\""}
+{"id":"OUT.signs.010","ko":"{indent}{indent}{space:7}표지판에 적혀 있다.{indent}{indent}{space:7}\"세상의 끝!\"{indent}{indent}{space:2}하늘이 어두워지고{indent}{space:2}강력한 마법이 온몸을 감싼다!"}
+{"id":"OUT.signs.011","ko":"{indent}{indent}{indent}{space:8}표지판에 적혀 있다.{indent}{indent}{space:2}\"행운은 용감한 자의 편이다!\""}
+{"id":"OUT.signs.012","ko":"{space:8}받침대 위에{indent}{space:5}이런 글이 새겨져 있다.{indent}{indent}{space:3}\"내 이름은 오지만디아스,{indent}{space:8}왕 중의 왕이다.{indent}{space:6}권세 있는 자들아,{indent}{space:3}내 업적을 보고 절망하라!\"{indent}{indent}{space:3}그 곁에는 아무것도 없다.{indent}{space:2}기묘한 힘이 느껴진다!"}
+{"id":"OUT.signs.013","ko":"{indent}{indent}{indent}{indent}{space:3}강력한 마법이 온몸을{indent}{space:7}감싸는 게 느껴진다!"}
+{"id":"OUT.signs.014","ko":"{indent}{indent}{indent}{space:4}누군가 말하는 소리가 들린다.{indent}{indent} \"투리스 스키엔티아 마그노페레\""}
+{"id":"MI.U1.vocabulary.000","ko":"도마뱀인간"}
+{"id":"MI.U1.vocabulary.001","ko":"인간"}
+{"id":"MI.U1.vocabulary.002","ko":"엘프"}
+{"id":"MI.U1.vocabulary.003","ko":"드워프"}
+{"id":"MI.U1.vocabulary.004","ko":"보빗"}
+{"id":"MI.U1.vocabulary.005","ko":"맨손"}
+{"id":"MI.U1.vocabulary.006","ko":"단검"}
+{"id":"MI.U1.vocabulary.007","ko":"철퇴"}
+{"id":"MI.U1.vocabulary.008","ko":"도끼"}
+{"id":"MI.U1.vocabulary.009","ko":"밧줄과 쇠못"}
+{"id":"MI.U1.vocabulary.010","ko":"검"}
+{"id":"MI.U1.vocabulary.011","ko":"대검"}
+{"id":"MI.U1.vocabulary.012","ko":"활과 화살"}
+{"id":"MI.U1.vocabulary.013","ko":"부적"}
+{"id":"MI.U1.vocabulary.014","ko":"마법봉"}
+{"id":"MI.U1.vocabulary.015","ko":"지팡이"}
+{"id":"MI.U1.vocabulary.016","ko":"삼각종"}
+{"id":"MI.U1.vocabulary.017","ko":"권총"}
+{"id":"MI.U1.vocabulary.018","ko":"광선검"}
+{"id":"MI.U1.vocabulary.019","ko":"페이저"}
+{"id":"MI.U1.vocabulary.020","ko":"블래스터"}
+{"id":"MI.U1.vocabulary.021","ko":"맨손"}
+{"id":"MI.U1.vocabulary.022","ko":"단검"}
+{"id":"MI.U1.vocabulary.023","ko":"철퇴"}
+{"id":"MI.U1.vocabulary.024","ko":"도끼"}
+{"id":"MI.U1.vocabulary.025","ko":"밧줄"}
+{"id":"MI.U1.vocabulary.026","ko":"검"}
+{"id":"MI.U1.vocabulary.027","ko":"대검"}
+{"id":"MI.U1.vocabulary.028","ko":"활"}
+{"id":"MI.U1.vocabulary.029","ko":"부적"}
+{"id":"MI.U1.vocabulary.030","ko":"마법봉"}
+{"id":"MI.U1.vocabulary.031","ko":"지팡이"}
+{"id":"MI.U1.vocabulary.032","ko":"삼각종"}
+{"id":"MI.U1.vocabulary.033","ko":"권총"}
+{"id":"MI.U1.vocabulary.034","ko":"광선검"}
+{"id":"MI.U1.vocabulary.035","ko":"페이저"}
+{"id":"MI.U1.vocabulary.036","ko":"블래스터"}
+{"id":"MI.U1.vocabulary.037","ko":"생명력"}
+{"id":"MI.U1.vocabulary.038","ko":"힘"}
+{"id":"MI.U1.vocabulary.039","ko":"민첩성"}
+{"id":"MI.U1.vocabulary.040","ko":"지구력"}
+{"id":"MI.U1.vocabulary.041","ko":"매력"}
+{"id":"MI.U1.vocabulary.042","ko":"지혜"}
+{"id":"MI.U1.vocabulary.043","ko":"지능"}
+{"id":"MI.U1.vocabulary.044","ko":"금"}
+{"id":"MI.U1.vocabulary.045","ko":"종족"}
+{"id":"MI.U1.vocabulary.046","ko":"직업"}
+{"id":"MI.U1.vocabulary.047","ko":"기도"}
+{"id":"MI.U1.vocabulary.048","ko":"열기"}
+{"id":"MI.U1.vocabulary.049","ko":"잠금 해제"}
+{"id":"MI.U1.vocabulary.050","ko":"마법 화살"}
+{"id":"MI.U1.vocabulary.051","ko":"훔치기"}
+{"id":"MI.U1.vocabulary.052","ko":"내려갈 사다리"}
+{"id":"MI.U1.vocabulary.053","ko":"올라갈 사다리"}
+{"id":"MI.U1.vocabulary.054","ko":"순간이동"}
+{"id":"MI.U1.vocabulary.055","ko":"생성"}
+{"id":"MI.U1.vocabulary.056","ko":"파괴"}
+{"id":"MI.U1.vocabulary.057","ko":"즉사"}
+{"id":"MI.U1.vocabulary.058","ko":"맨몸"}
+{"id":"MI.U1.vocabulary.059","ko":"가죽 갑옷"}
+{"id":"MI.U1.vocabulary.060","ko":"사슬 갑옷"}
+{"id":"MI.U1.vocabulary.061","ko":"판금 갑옷"}
+{"id":"MI.U1.vocabulary.062","ko":"우주복"}
+{"id":"MI.U1.vocabulary.063","ko":"반사복"}
+{"id":"MI.U1.vocabulary.064","ko":"농부"}
+{"id":"MI.U1.vocabulary.065","ko":"전사"}
+{"id":"MI.U1.vocabulary.066","ko":"성직자"}
+{"id":"MI.U1.vocabulary.067","ko":"마법사"}
+{"id":"MI.U1.vocabulary.068","ko":"도적"}
+{"id":"MI.U1.vocabulary.069","ko":"도보"}
+{"id":"MI.U1.vocabulary.070","ko":"말"}
+{"id":"MI.U1.vocabulary.071","ko":"수레"}
+{"id":"MI.U1.vocabulary.072","ko":"뗏목"}
+{"id":"MI.U1.vocabulary.073","ko":"호위함"}
+{"id":"MI.U1.vocabulary.074","ko":"비행차"}
+{"id":"MI.U1.vocabulary.075","ko":"왕복선"}
+{"id":"MI.U1.vocabulary.076","ko":"팬텀"}
+{"id":"MI.U1.vocabulary.077","ko":"우주 순양함"}
+{"id":"MI.U1.vocabulary.078","ko":"전투 기지"}
+{"id":"MI.U1.vocabulary.079","ko":"시간 여행선"}
+{"id":"MI.U1.vocabulary.080","ko":"북쪽"}
+{"id":"MI.U1.vocabulary.081","ko":"남쪽"}
+{"id":"MI.U1.vocabulary.082","ko":"동쪽"}
+{"id":"MI.U1.vocabulary.083","ko":"서쪽"}
+{"id":"MI.U1.vocabulary.084","ko":"대기"}
+{"id":"MI.U1.vocabulary.085","ko":"가속"}
+{"id":"MI.U1.vocabulary.086","ko":"공격 "}
+{"id":"MI.U1.vocabulary.087","ko":"탑승 "}
+{"id":"MI.U1.vocabulary.088","ko":"주문 "}
+{"id":"MI.U1.vocabulary.089","ko":"버리기"}
+{"id":"MI.U1.vocabulary.090","ko":"진입"}
+{"id":"MI.U1.vocabulary.091","ko":"발사 "}
+{"id":"MI.U1.vocabulary.092","ko":"줍기"}
+{"id":"MI.U1.vocabulary.093","ko":"초공간 도약"}
+{"id":"MI.U1.vocabulary.094","ko":"주변 조사"}
+{"id":"MI.U1.vocabulary.095","ko":"오르내리기"}
+{"id":"MI.U1.vocabulary.096","ko":"소리"}
+{"id":"MI.U1.vocabulary.097","ko":"열기"}
+{"id":"MI.U1.vocabulary.098","ko":"종료 - 저장 중... "}
+{"id":"MI.U1.vocabulary.099","ko":"장비 선택 W무기,A갑옷,S주문: "}
+{"id":"MI.U1.vocabulary.100","ko":"훔치기"}
+{"id":"MI.U1.vocabulary.101","ko":"거래"}
+{"id":"MI.U1.vocabulary.102","ko":"잠금 해제"}
+{"id":"MI.U1.vocabulary.103","ko":"시점"}
+{"id":"MI.U1.vocabulary.104","ko":"내리기"}
+{"id":"MI.U1.vocabulary.105","ko":"상태"}
+{"id":"MI.U1.vocabulary.106","ko":"붉은 보석"}
+{"id":"MI.U1.vocabulary.107","ko":"초록 보석"}
+{"id":"MI.U1.vocabulary.108","ko":"푸른 보석"}
+{"id":"MI.U1.vocabulary.109","ko":"흰 보석"}
+{"id":"MI.U1.disk.000","ko":"울티마"}
+{"id":"MI.U1.disk.001","ko":"플레이어"}
+{"id":"MI.U1.ready.000","ko":"없음"}
+{"id":"MI.U1.ready.001","ko":"주문:"}
+{"id":"MI.U1.ready.002","ko":"무기:"}
+{"id":"MI.U1.ready.003","ko":"갑옷:"}
+{"id":"MI.U1.enemy.000","ko":"적 함선"}
+{"id":"GEN.sex.000","ko":"남성"}
+{"id":"GEN.sex.001","ko":"여성"}
+{"id":"OUT.incantation.000","ko":"{indent}\"델키오 에레 우이!\" "}
+{"id":"OUT.incantation.001","ko":"{indent}\"인테르피키오 눈크!\" "}
+{"id":"TWN.drops.000","ko":"없음"}
+{"id":"TWN.drops.001","ko":"펜스"}
+{"id":"TWN.drops.002","ko":"무기:"}
+{"id":"TWN.drops.003","ko":"갑옷:"}
+{"id":"CAS.drops.000","ko":"없음"}
+{"id":"CAS.drops.001","ko":"펜스"}
+{"id":"CAS.drops.002","ko":"무기:"}
+{"id":"CAS.drops.003","ko":"갑옷:"}
+{"id":"TWN.people.000","ko":"왕"}
+{"id":"TWN.people.001","ko":"상인"}
+{"id":"TWN.people.002","ko":"공주"}
+{"id":"TWN.people.003","ko":"경비병"}
+{"id":"TWN.people.004","ko":"광대"}
+{"id":"TWN.people.005","ko":"술집 아가씨"}
+{"id":"TWN.alternate.000","ko":"호색한"}
+{"id":"SPA.orbit.000","ko":"추진"}
+{"id":"SPA.orbit.001","ko":"역추진"}
+{"id":"SPA.orbit.002","ko":"시계 방향"}
+{"id":"SPA.orbit.003","ko":"반시계 방향"}
+{"id":"SPA.flight.000","ko":"상승"}
+{"id":"SPA.flight.001","ko":"하강"}
+{"id":"SPA.flight.002","ko":"오른쪽"}
+{"id":"SPA.flight.003","ko":"왼쪽"}
+{"id":"GEN.inline.896c","ko":"{glyph:1b}{glyph:1b}{glyph:1b} 울티마 I {glyph:1b}{glyph:1b}{glyph:1b}{line}{line}{space:14}가장 어두운{line}{space:14}지하 미궁에서{line}{space:13}깊은 우주까지!{line}{line}{line}{space:7}a) 새 인물 만들기{line}{space:7}b) 이전 게임 계속하기{line}{line}{space:13}선택하시오: "}
+{"id":"GEN.inline.8a33","ko":"플레이어 디스크를 넣으시오."}
+{"id":"GEN.inline.8acd","ko":"{glyph:0e} 인물 만들기 {glyph:18}{indent}"}
+{"id":"GEN.inline.8b34","ko":" 위아래 화살표로 커서를 옮기시오.{indent} 리턴과 / 키로도 이동할 수 있소.{indent} 왼쪽 화살표로 능력치를 낮추고{indent} 오른쪽 화살표로 높이시오.{indent} 다 마치면 스페이스 키를 누르시오.{indent} 처음 메뉴로 돌아가려면 ESC를 누르시오."}
+{"id":"GEN.inline.8c8b","ko":"a) 인간{line}{space:11}b) 엘프{line}{space:11}c) 드워프{line}{space:11}d) 보빗"}
+{"id":"GEN.inline.8cbb","ko":"종족을 고르시오: "}
+{"id":"GEN.inline.8ce5","ko":"종족  "}
+{"id":"GEN.inline.8d43","ko":"a) 남성{line}{space:11}b) 여성"}
+{"id":"GEN.inline.8d5e","ko":"성별을 고르시오: "}
+{"id":"GEN.inline.8d87","ko":"성별  "}
+{"id":"GEN.inline.8d9f","ko":"a) 전사{line}{space:11}b) 성직자{line}{space:11}c) 마법사{line}{space:11}d) 도적"}
+{"id":"GEN.inline.8dd4","ko":"직업을 고르시오: "}
+{"id":"GEN.inline.8dff","ko":"직업  "}
+{"id":"GEN.inline.8e67","ko":"이름을 입력하시오: "}
+{"id":"GEN.inline.8eee","ko":"{indent} 이 인물을 저장할까요? (Y-N) "}
+{"id":"GEN.inline.8f39","ko":"쓰기 금지된 디스크입니다."}
+{"id":"GEN.inline.8f5f","ko":"플레이어 디스크가 없습니다.{indent} 새 플레이어 디스크를 초기화할까요? (Y-N) "}
+{"id":"GEN.inline.8fc6","ko":"남은 능력치 점수: "}
+{"id":"GEN.inline.90ef","ko":"새 플레이어 디스크의 슬롯과{indent} 드라이브 번호를 입력하시오."}
+{"id":"GEN.inline.912f","ko":"슬롯:   ( )"}
+{"id":"GEN.inline.9140","ko":"드라이브:  ( )"}
+{"id":"GEN.inline.9211","ko":"Disk II가 연결되지 않았습니다."}
+{"id":"GEN.inline.9255","ko":"지울까요? 대상: "}
+{"id":"GEN.inline.9266","ko":"ProDOS 형식이 아닌 디스크"}
+{"id":"GEN.inline.92a0","ko":"  (Y-N) "}
+{"id":"GEN.inline.92de","ko":"디스크를 초기화할 수 없습니다."}
+{"id":"GEN.inline.92ff","ko":"쓰기 금지된 디스크입니다."}
+{"id":"GEN.inline.931e","ko":"드라이브 회전 속도 오류입니다."}
+{"id":"GEN.inline.935a","ko":"초기화 실패. MLI 오류 #"}
+{"id":"GEN.inline.939a","ko":"계속하려면 스페이스 키: "}
+{"id":"OUT.inline.8a1d","ko":"{indent}부활을 시도한다!"}
+{"id":"OUT.inline.8a90","ko":": "}
+{"id":"OUT.inline.8b36","ko":"무기: "}
+{"id":"OUT.inline.8b5b","ko":"{indent}빗나갔다!"}
+{"id":"OUT.inline.8b8e","ko":"{indent}공격 실패"}
+{"id":"OUT.inline.8bc4","ko":"{indent}명중"}
+{"id":"OUT.inline.8bde","ko":" 피해"}
+{"id":"OUT.inline.8bee","ko":"{indent}처치"}
+{"id":"OUT.inline.8c31","ko":"동화! "}
+{"id":"OUT.inline.8c45","ko":"은화! "}
+{"id":"OUT.inline.8c55","ko":"금화!"}
+{"id":"OUT.inline.8c84","ko":" 대상: "}
+{"id":"OUT.inline.8c95","ko":"! "}
+{"id":"OUT.inline.8cf8","ko":"먼저 탈것에서 내리시오(X)!"}
+{"id":"OUT.inline.8d22","ko":"탈것이 없다!"}
+{"id":"OUT.inline.8d57","ko":"올라탄다: "}
+{"id":"OUT.inline.8d99","ko":"{line}{line}{line}{line}{space:3}안에 들어서니 구멍 네 개가 보인다.{line}{space:3}구멍마다 이런 표시가 있다.{line}{line}{space:13}o  o  o  o{line}{space:13}R  G  B  W{line}{line}"}
+{"id":"OUT.inline.8e0c","ko":"{space:2}지금은 이 장치를 어떻게 작동하는지{line}{space:2}알 수 없다."}
+{"id":"OUT.inline.8e93","ko":"{space:5}이 장치를 작동하는 데 필요한{line}{space:4}보석을 다 모으지 못했다!"}
+{"id":"OUT.inline.8f2f","ko":"{indent}그 주문은 다 썼다!"}
+{"id":"OUT.inline.8f5c","ko":"{indent}실패! 지하 미궁 전용 주문이다!"}
+{"id":"OUT.inline.8fb8","ko":"실패!"}
+{"id":"OUT.inline.8fc9","ko":"빗나갔다!"}
+{"id":"OUT.inline.9040","ko":"{indent}\"포텐티스 라우디스!\""}
+{"id":"OUT.inline.906d","ko":" 샤잠!"}
+{"id":"OUT.inline.9097","ko":"{indent}괴물이 사라졌다!"}
+{"id":"OUT.inline.90dd","ko":" 중..."}
+{"id":"OUT.inline.9162","ko":"{fresh}임무를 완수했다!"}
+{"id":"OUT.inline.91a9","ko":"{indent}발견:"}
+{"id":"OUT.call.91c4","ko":""}
+{"id":"OUT.inline.9211","ko":"{fresh}능력치 상승: +"}
+{"id":"OUT.inline.9251","ko":"대포"}
+{"id":"OUT.inline.9263","ko":"무엇을?"}
+{"id":"OUT.inline.926e","ko":"레이저"}
+{"id":"OUT.inline.927e","ko":"{indent}빗나갔다!"}
+{"id":"OUT.inline.92ae","ko":"{indent}공격 실패"}
+{"id":"OUT.inline.92e5","ko":"저장 완료."}
+{"id":"OUT.inline.92fd","ko":" 무엇을?"}
+{"id":"OUT.inline.9313","ko":"여기 두고 갈 수 없다!"}
+{"id":"OUT.inline.937b","ko":"육지로 갈 수 없다!"}
+{"id":"OUT.inline.93d9","ko":"앞을 가로막는 적:"}
+{"id":"OUT.call.93fd","ko":""}
+{"id":"OUT.inline.9848","ko":" 공격! "}
+{"id":"OUT.inline.988a","ko":"빗나갔다!"}
+{"id":"OUT.inline.98a1","ko":"명중! "}
+{"id":"OUT.inline.98c6","ko":" 피해"}
+{"id":"OUT.inline.9a50","ko":"도시 "}
+{"id":"TWN.inline.8aca","ko":"막혔다"}
+{"id":"TWN.inline.8afb","ko":"무기: "}
+{"id":"TWN.inline.8b1e","ko":": "}
+{"id":"TWN.inline.8b49","ko":"아무것도 없다"}
+{"id":"TWN.inline.8ba4","ko":"빗나갔다!"}
+{"id":"TWN.inline.8bd0","ko":"명중: "}
+{"id":"TWN.inline.8bdf","ko":"! "}
+{"id":"TWN.inline.8c26","ko":" 피해"}
+{"id":"TWN.inline.8c40","ko":"처치했다!"}
+{"id":"TWN.inline.8c9f","ko":"-- 흠... 효과가 없나?"}
+{"id":"TWN.inline.8cbe","ko":" P펜스,W무기,A갑옷: "}
+{"id":"TWN.inline.8d0a","ko":"{indent}얼마나? "}
+{"id":"TWN.inline.8d33","ko":"{indent}그만큼은 없다!"}
+{"id":"TWN.inline.8d71","ko":"{indent}좋다!"}
+{"id":"TWN.inline.8dc4","ko":"{indent}샤잠!"}
+{"id":"TWN.inline.8de7","ko":"{indent}알라카조트!"}
+{"id":"TWN.inline.8ec6","ko":"{glyph:0e} 버리기 {glyph:18}"}
+{"id":"TWN.inline.8eec","ko":"{key:item}) "}
+{"id":"TWN.inline.8f29","ko":"없음"}
+{"id":"TWN.inline.8f3f","ko":" 무엇을?"}
+{"id":"TWN.inline.8f4f","ko":" 동작은{indent}야외에서만 가능하다!"}
+{"id":"TWN.inline.8f99","ko":"{indent}여긴 아무것도 없다"}
+{"id":"TWN.inline.8fc6","ko":"{indent}이런! 들켰다!"}
+{"id":"TWN.inline.8fe9","ko":"{indent}발견했다!{indent}"}
+{"id":"TWN.inline.9035","ko":" 자루의 식량!"}
+{"id":"TWN.call.9071","ko":""}
+{"id":"TWN.call.9080","ko":""}
+{"id":"TWN.inline.9098","ko":"{indent}아무도 말을 섞으려 하지 않는다!"}
+{"id":"TWN.inline.90d0","ko":"{indent}계산대 옆으로 가시오!"}
+{"id":"TWN.inline.90f0","ko":"-구입(B), 판매(S): "}
+{"id":"TWN.inline.9112","ko":"-없음"}
+{"id":"TWN.inline.911e","ko":"-구입: "}
+{"id":"TWN.inline.913d","ko":"-판매: "}
+{"id":"TWN.inline.919f","ko":") "}
+{"id":"TWN.inline.91b1","ko":"- "}
+{"id":"TWN.inline.9244","ko":"없음"}
+{"id":"TWN.inline.926f","ko":"{indent} 식량 열 개들이 한 묶음에 {number:price}펜스요.{indent} 몇 묶음이나{indent}{space:6}사시겠소?"}
+{"id":"TWN.inline.9371","ko":" 묶음의 식량"}
+{"id":"TWN.inline.93eb","ko":") "}
+{"id":"TWN.inline.93fd","ko":"- "}
+{"id":"TWN.inline.949e","ko":") "}
+{"id":"TWN.inline.94b0","ko":"- "}
+{"id":"TWN.inline.94f1","ko":"{indent}{space:4}무기가 하나도 없소!"}
+{"id":"TWN.inline.95b9","ko":") "}
+{"id":"TWN.inline.95cb","ko":"- "}
+{"id":"TWN.inline.965d","ko":"{space:7}빈털터리시군!{indent}{indent}{space:3}쓸 돈이 좀 생기거든{indent}{space:5}다시 오시오."}
+{"id":"TWN.inline.96b8","ko":"{indent}{space:2}주점 주인이 말한다.{indent}{indent}{space:3}자, 시원하게 한잔하시오!"}
+{"id":"TWN.inline.96fc","ko":"맥주"}
+{"id":"TWN.inline.9728","ko":"{space:3}유혹에 넘어갔다!{indent}{indent}{space:5}기나긴 밤을 보내고{indent}{space:7}돌아왔다."}
+{"id":"TWN.inline.978d","ko":"{space:6}이건 알아 두시오.{indent}"}
+{"id":"TWN.inline.97c2","ko":"{space:5}우주여행을 할 때는 말이오!{indent}{space:5}적어도 적 함선{indent}{space:4} 20척을 격파해야{indent}{space:6}에이스가 된다오!"}
+{"id":"TWN.inline.9820","ko":"{space:5}경계할 사람은 "}
+{"id":"TWN.inline.983f","ko":" 공주를 구하는 자는 큰 상을 받소.{indent} 레벨 8 에이스라면 공주가{indent}특별한 선물도 하나 더{indent}{space:5}준다더군!"}
+{"id":"TWN.inline.98b3","ko":"  과거로 돌아가야 하오."}
+{"id":"TWN.inline.98d4","ko":"{space:5}사악한 보석을{indent}{space:8}파괴해야 하오!"}
+{"id":"TWN.inline.98fe","ko":"  호수와 연못 중에는{indent} 강한 마력이 깃든 곳이 많소!"}
+{"id":"TWN.inline.993b","ko":"{space:5}이건 참 멋진 게임이오!"}
+{"id":"TWN.inline.9957","ko":"  천 년도 더 전에 마법사 몬데인이{indent}사악한 보석을 만들었소. 그 보석으로{indent} 불멸의 몸이 되었으니 그 누구도{indent} 이제 그를 이길 수{indent}{space:10}없다오."}
+{"id":"TWN.inline.99e4","ko":"울티마에서 그대가 할 일은{indent} 온 세상을 돌며{indent}{space:3}시간 여행선을 찾는 것이오.{indent} 그걸 찾거든 과거로 돌아가시오.{indent}몬데인이 사악한 보석을 만들기{indent} 전으로 가서 그자를{indent}쓰러뜨려야 하오."}
+{"id":"TWN.inline.9af0","ko":"{space:6}오늘은 영업이 끝났소"}
+{"id":"TWN.inline.9b16","ko":"{space:7}a) 말    - "}
+{"id":"TWN.inline.9b2e","ko":"{space:7}b) 수레   - "}
+{"id":"TWN.inline.9b4b","ko":"{space:7}c) 뗏목   - "}
+{"id":"TWN.inline.9b63","ko":"{space:7}d) 호위함  - "}
+{"id":"TWN.inline.9b96","ko":"{space:7}e) 비행차  - "}
+{"id":"TWN.inline.9bb3","ko":"{space:7}f) 왕복선  - "}
+{"id":"TWN.inline.9c7d","ko":") "}
+{"id":"TWN.inline.9c8f","ko":"- "}
+{"id":"TWN.inline.9cc2","ko":"{indent} 팔 만한 갑옷이 없소!"}
+{"id":"TWN.inline.9d5c","ko":"{indent}{space:4}먹다 남은 음식? 사양하오!"}
+{"id":"TWN.inline.9d7f","ko":"{indent}{space:3}미안하지만 중고품은{indent}{space:9}취급하지 않소."}
+{"id":"TWN.inline.9db1","ko":"{indent}{space:5}주문은 사지 않소!"}
+{"id":"TWN.inline.9dd2","ko":"{indent}{space:3}술이라면 이미{indent}{space:10}넘쳐난다오!"}
+{"id":"TWN.inline.9e3e","ko":"{space:11}팔렸소!"}
+{"id":"TWN.inline.9e4d","ko":"{space:11}됐소!"}
+{"id":"TWN.inline.9e5c","ko":"  돈이 모자라오!   "}
+{"id":"TWN.inline.9ef5","ko":" 무엇을?"}
+{"id":"TWN.inline.9fe2","ko":"{indent}경비병이 공격한다!{indent}"}
+{"id":"TWN.inline.a01c","ko":"빗나갔다!"}
+{"id":"TWN.inline.a040","ko":"명중... "}
+{"id":"TWN.inline.a055","ko":" 피해"}
+{"id":"TWN.inline.a0c1","ko":"{indent}음유시인 이올로가 노래한다.{indent}호 에요 헤 흠!"}
+{"id":"TWN.inline.a11d","ko":"{indent}이올로가 뭔가 훔쳤다!"}
+{"id":"TWN.inline.a194","ko":"{indent}도시 "}
+{"id":"TWN.inline.a318","ko":"0"}
+{"id":"CAS.inline.8ac4","ko":"{indent} 공주를 구했다! 그 이름은{indent}"}
+{"id":"CAS.inline.8aef","ko":". 공주가 보답으로{indent}  생명력과 펜스, 경험치를{indent}{space:6}각각 500씩 주었다.{indent}{indent}"}
+{"id":"CAS.inline.8b7b","ko":"  공주가 말한다. 이제 그대는{indent}시간 여행을 떠날 준비가 되었고{indent}   저 멀리 북서쪽에{indent} 시간 여행선이 있다고!"}
+{"id":"CAS.inline.8c1b","ko":"막혔다"}
+{"id":"CAS.inline.8c56","ko":"무기: "}
+{"id":"CAS.inline.8c79","ko":": "}
+{"id":"CAS.inline.8ca4","ko":"대기"}
+{"id":"CAS.inline.8cfc","ko":"빗나갔다!"}
+{"id":"CAS.inline.8d31","ko":"명중: "}
+{"id":"CAS.inline.8d40","ko":"! "}
+{"id":"CAS.inline.8d8e","ko":" 피해"}
+{"id":"CAS.inline.8da8","ko":"처치했다!"}
+{"id":"CAS.inline.8dc8","ko":"{indent}열쇠를 찾았다!"}
+{"id":"CAS.inline.8e3c","ko":"-- 흠... 효과가 없나?"}
+{"id":"CAS.inline.8e5b","ko":" P펜스,W무기,A갑옷: "}
+{"id":"CAS.inline.8ea7","ko":"{indent}얼마나? "}
+{"id":"CAS.inline.8ed0","ko":"{indent}그만큼은 없다!"}
+{"id":"CAS.inline.8f15","ko":"{indent}좋다!"}
+{"id":"CAS.inline.8f1f","ko":"{indent}샤잠!"}
+{"id":"CAS.inline.905b","ko":"{glyph:0e} 버리기 {glyph:18}"}
+{"id":"CAS.inline.9081","ko":"{key:item}) "}
+{"id":"CAS.inline.90be","ko":"없음"}
+{"id":"CAS.inline.90e7","ko":"{indent}여긴 아무것도 없다"}
+{"id":"CAS.inline.9102","ko":"{indent}왕의 허락을{indent}받지 못했다!"}
+{"id":"CAS.inline.9138","ko":" 동작은{indent}야외에서만 가능하다!"}
+{"id":"CAS.inline.9182","ko":"{indent}여긴 아무것도 없다"}
+{"id":"CAS.inline.91af","ko":"{indent}이런! 들켰다!"}
+{"id":"CAS.inline.91d2","ko":"{indent}발견했다!{indent}"}
+{"id":"CAS.inline.921e","ko":" 자루의 식량!"}
+{"id":"CAS.call.925a","ko":""}
+{"id":"CAS.call.9269","ko":""}
+{"id":"CAS.inline.927c","ko":" 상대: 왕"}
+{"id":"CAS.inline.9295","ko":"{indent}왕이 여기 없다!"}
+{"id":"CAS.inline.92af","ko":"{indent}왕이 제안을 거절했다!"}
+{"id":"CAS.inline.92d7","ko":"{indent}무엇을 바치겠는가?{indent}펜스(P), 봉사(S): "}
+{"id":"CAS.inline.930e","ko":"어느 쪽도 아니다"}
+{"id":"CAS.inline.931a","ko":"펜스{indent}얼마나? "}
+{"id":"CAS.inline.9348","ko":"{indent}그만큼은 없다!"}
+{"id":"CAS.inline.9397","ko":"{indent}그 보답으로 그대에게{indent}생명력 "}
+{"id":"CAS.inline.93c3","ko":" 점을 주노라!"}
+{"id":"CAS.inline.93fb","ko":"봉사"}
+{"id":"CAS.inline.940e","ko":"{indent}그대는 이미 나를 위해{indent}임무를 수행 중이네!"}
+{"id":"CAS.inline.9447","ko":"떠나서 이곳을 찾게나.{line}{line}"}
+{"id":"CAS.inline.947e","ko":"{line}{line}{space:6}임무를 마치기 전에는{line}{space:6}돌아오지 말게!"}
+{"id":"CAS.inline.94b4","ko":"가서 이 괴물을 처치하게.{line}{line}"}
+{"id":"CAS.inline.94f2","ko":"{indent}오, "}
+{"id":"CAS.inline.94fe","ko":"! 그대가{indent}임무를 완수했군!{indent}"}
+{"id":"CAS.inline.952b","ko":"{indent}보상으로 그대의 힘을{indent}"}
+{"id":"CAS.inline.9568","ko":"점"}
+{"id":"CAS.call.957a","ko":""}
+{"id":"CAS.inline.957d","ko":" 높여 주노라."}
+{"id":"CAS.inline.959d","ko":"보답으로 한 가지 알려 주지.{indent}"}
+{"id":"CAS.inline.95de","ko":"시간 여행선을 발진시키려면{indent}네 가지 보석이 모두 필요하네!{indent}{indent}왕이 붉은 보석을 건넨다."}
+{"id":"CAS.inline.963e","ko":"승리하려면 반드시{indent}시간 여행선을 타야 하네!{indent}{indent}왕이 그대에게{indent}초록 보석을 건넨다!"}
+{"id":"CAS.inline.969b","ko":"우주의 에이스라면 공주가{indent}시간 여행을 도와줄 걸세!{indent}{indent}왕이 그대에게{indent}푸른 보석을 건넨다!"}
+{"id":"CAS.inline.96f4","ko":"내 창고에서 물건을 아홉 개 가져가게.{indent}단 아홉 개만일세!{indent}{indent}왕이 그대에게{indent}흰 보석도 건넨다!"}
+{"id":"CAS.inline.976d","ko":" 무엇을?"}
+{"id":"CAS.inline.978a","ko":"{indent}없다: "}
+{"id":"CAS.inline.97a2","ko":"이 자물쇠에{indent}맞는"}
+{"id":"CAS.call.97b6","ko":""}
+{"id":"CAS.inline.97b9","ko":" 열쇠!"}
+{"id":"CAS.inline.97de","ko":"{indent}문이 열렸다!"}
+{"id":"CAS.inline.9939","ko":" 경비병이 공격한다!{indent}"}
+{"id":"CAS.inline.9981","ko":"빗나갔다!"}
+{"id":"CAS.inline.99a6","ko":"명중... "}
+{"id":"CAS.inline.99bb","ko":" 피해"}
+{"id":"CAS.inline.9a26","ko":" 광대 귀노가 노래한다.{indent}열쇠는 내게 있지!"}
+{"id":"CAS.inline.9a86","ko":" 광대가 뭔가 훔쳤다!"}
+{"id":"CAS.inline.9c69","ko":"0"}
+{"id":"DNG.inline.898f","ko":"{glyph:0e} 지하층 "}
+{"id":"DNG.inline.89c0","ko":"{glyph:0e} 남쪽 {glyph:18}"}
+{"id":"DNG.inline.89d0","ko":"{glyph:0e} 북쪽 {glyph:18}"}
+{"id":"DNG.inline.89e5","ko":"{glyph:0e} 서쪽 {glyph:18}{glyph:06}"}
+{"id":"DNG.inline.89f5","ko":"{glyph:0e} 동쪽 {glyph:18}{glyph:06}"}
+{"id":"DNG.inline.8b13","ko":"{indent}관"}
+{"id":"DNG.inline.8be2","ko":"{indent}상자"}
+{"id":"DNG.inline.8c1b","ko":"상자"}
+{"id":"DNG.inline.8ea7","ko":" - 길이 막혔다!"}
+{"id":"DNG.inline.8ed6","ko":"{indent}밧줄과 쇠못 덕에{indent}함정을 피했다!"}
+{"id":"DNG.inline.8f07","ko":" - 함정이다!"}
+{"id":"DNG.inline.8f65","ko":"막혔다"}
+{"id":"DNG.inline.8f96","ko":"무기: "}
+{"id":"DNG.inline.8fb9","ko":"아무것도 없다"}
+{"id":"DNG.inline.9019","ko":"빗나갔다!"}
+{"id":"DNG.inline.906e","ko":"명중! "}
+{"id":"DNG.inline.909d","ko":" 피해"}
+{"id":"DNG.inline.90b6","ko":" 처치!"}
+{"id":"DNG.inline.90cf","ko":"{indent}그 주문은 다 썼다!"}
+{"id":"DNG.inline.911b","ko":" - 실패!"}
+{"id":"DNG.inline.913f","ko":"{indent}\"포텐티스 라우디스!\""}
+{"id":"DNG.inline.91a2","ko":"관"}
+{"id":"DNG.inline.91ac","ko":" 열림!"}
+{"id":"DNG.inline.91cb","ko":"실패!"}
+{"id":"DNG.inline.91e8","ko":"상자"}
+{"id":"DNG.inline.92bb","ko":"사다리가 생겼다!"}
+{"id":"DNG.inline.9303","ko":"순간이동했다!"}
+{"id":"DNG.inline.932a","ko":"역장이 생겼다!"}
+{"id":"DNG.inline.9356","ko":"역장이 사라졌다!"}
+{"id":"DNG.inline.9393","ko":" 파괴!"}
+{"id":"DNG.inline.94c6","ko":"{indent}임무를 완수했다!"}
+{"id":"DNG.inline.9536","ko":"{indent}발견한 것: "}
+{"id":"DNG.inline.9591","ko":" 금화"}
+{"id":"DNG.inline.95b9","ko":",{indent}"}
+{"id":"DNG.inline.95c4","ko":"그리고 "}
+{"id":"DNG.inline.95d8","ko":" 은화"}
+{"id":"DNG.inline.95ed","ko":", "}
+{"id":"DNG.inline.95fd","ko":"그리고 "}
+{"id":"DNG.inline.960b","ko":" 동화"}
+{"id":"DNG.inline.9633","ko":" 무엇을?"}
+{"id":"DNG.inline.9644","ko":"{indent}사다리를 마주 보고 서야 한다!"}
+{"id":"DNG.inline.9673","ko":" 올라간 층: 지하 "}
+{"id":"DNG.inline.96e7","ko":"{indent}생명력 증가: "}
+{"id":"DNG.inline.9707","ko":"점"}
+{"id":"DNG.inline.972f","ko":" 내려간 층: 지하 "}
+{"id":"DNG.inline.9768","ko":" 관"}
+{"id":"DNG.inline.97c2","ko":"{indent}조심하라!"}
+{"id":"DNG.inline.9808","ko":" 동작은{indent}야외에서만 가능하다!"}
+{"id":"DNG.inline.9848","ko":" 상자"}
+{"id":"DNG.inline.985f","ko":" - 여기 없다!"}
+{"id":"DNG.inline.988b","ko":"{indent}함정을 건드렸다!"}
+{"id":"DNG.inline.9a0e","ko":"{indent}공격해 온 적: "}
+{"id":"DNG.inline.9a2c","ko":"!{indent}"}
+{"id":"DNG.inline.9a64","ko":"빗나갔다!"}
+{"id":"DNG.inline.9adc","ko":"명중... "}
+{"id":"DNG.inline.9af5","ko":" 피해"}
+{"id":"DNG.inline.9b31","ko":"정신 공격!"}
+{"id":"DNG.inline.9b60","ko":"도적이 훔친 것:"}
+{"id":"DNG.call.9b7e","ko":""}
+{"id":"DNG.inline.9ba3","ko":"갑옷이 파괴됐다!"}
+{"id":"DNG.inline.9bc6","ko":"그렘린이 식량을 훔쳤다!"}
+{"id":"DNG.inline.9cd2","ko":"{indent}조사 결과: "}
+{"id":"DNG.inline.9cf0","ko":"바닥문 발견!"}
+{"id":"DNG.inline.9d0b","ko":"비밀문 발견!"}
+{"id":"DNG.inline.9d25","ko":"아무것도 없다."}
+{"id":"SPA.inline.8992","ko":".."}
+{"id":"SPA.inline.89b3","ko":"방어막{line}연료"}
+{"id":"SPA.inline.8a33","ko":"{indent}이륙했다!"}
+{"id":"SPA.inline.8a78","ko":"{indent}연료가 없다!!{indent}영원히 표류할 것인가?!?"}
+{"id":"SPA.inline.8b8a","ko":"항성 근처에서 우주선이 녹아 버린다!"}
+{"id":"SPA.inline.8bbe","ko":"쾅!"}
+{"id":"SPA.inline.8c26","ko":"{indent}방어막이 소진됐다!"}
+{"id":"SPA.inline.8c4f","ko":"도킹 완료! 기지에 온 걸 환영하네!"}
+{"id":"SPA.inline.8c9a","ko":"{indent}미안하지만 도킹료로{indent}500펜스를 내지 않으면{indent}연료를 채워 줄 수 없네. "}
+{"id":"SPA.inline.8cf8","ko":"{indent}우주선 문이 열렸다.{indent}완전한 진공에 노출됐다!"}
+{"id":"SPA.inline.8da2","ko":"{indent}우주선을 고르시오: "}
+{"id":"SPA.inline.8dea","ko":"{indent}위쪽 우주선에 탔다."}
+{"id":"SPA.inline.8e12","ko":"{indent}아래쪽 우주선에 탔다."}
+{"id":"SPA.inline.8e3d","ko":"{indent}오른쪽 우주선에 탔다."}
+{"id":"SPA.inline.8e67","ko":"{indent}왼쪽 우주선에 탔다."}
+{"id":"SPA.inline.8e8b","ko":"{indent}그 선착장은 쓸 수 없다."}
+{"id":"SPA.inline.8f53","ko":"착륙할 때 열을 견딜 수 있는 건{indent}왕복선뿐이다!"}
+{"id":"SPA.inline.8f8d","ko":"무사히 착륙했다! "}
+{"id":"SPA.inline.909d","ko":"{indent}초공간 도약은 전방 시점에서만{indent}쓸 수 있다.{line}{glyph:0e}"}
+{"id":"SPA.inline.90e1","ko":"구역 탐색:{line}"}
+{"id":"SPA.inline.92a0","ko":"{indent}우주 선착장에서는{indent}시점을 바꿀 수 없다.{line}{glyph:0e}"}
+{"id":"SPA.inline.9374","ko":"속도 "}
+{"id":"SPA.inline.95c2","ko":"중앙"}
+{"id":"SPA.inline.96df","ko":"{indent}명중!!!"}
+{"id":"SPA.inline.9743","ko":"{indent}그대는 여전히 우주의 에이스다!"}
+{"id":"SPA.inline.9771","ko":"그대에게{indent}{indent}"}
+{"id":"SPA.inline.978d","ko":"새로 주어진 칭호는{indent}{indent}"}
+{"id":"SPA.inline.97a2","ko":"우주의 에이스!"}
+{"id":"SPA.inline.97d8","ko":"{indent}연료가 부족하다!"}
+{"id":"SPA.inline.980a","ko":"..."}
+{"id":"SPA.inline.9831","ko":" 광속!"}
+{"id":"SPA.inline.989b","ko":" 완료."}
+{"id":"SPA.inline.99ce","ko":"{indent}먼저 적 함선을 모두{indent}없애야 한다."}
+{"id":"SPA.inline.9ac0","ko":"외계인 발사!{line}{glyph:0e}"}
+{"id":"SPA.inline.9aec","ko":"피격됐다!"}
+{"id":"SPA.inline.9b30","ko":"{indent}방어막이 소진됐다!"}
+{"id":"TM.inline.8af5","ko":"{line}{space:3}안에 들어서니 구멍 네 개가 보인다.{line}{space:3}구멍마다 이런 표시가 있다.{line}{line}{line}{space:13}R  G  B  W{line}{line} 알맞은 보석이 각 구멍에 꼭 들어맞는다.{line}{line}{space:5}더 살펴보니{line}{space:6}두 가지 사실을 알 수 있다.{line}{line}{space:2}발진(LAUNCH)이라 적힌 단추가 있고,{line}{space:4}안에 갇혀 버린 그대에게는{line}{space:4}그걸 누르는 수밖에 없다는 것!"}
+{"id":"TM.inline.8c27","ko":"{line}{line}{line}  커다란 검은 단추를 누르자마자{line}제어판 곳곳에서 불빛이{line} 춤추기 시작한다.{line}{line}{space:2}발전기가 그대의 발밑에서{line}{space:9}바닥을 뒤흔든다.{line}{line} 작은 여행선이 덜컹거리며 떨리더니{line}{space:5}마침내 그대의 시간 여행이{line}{space:7}시작된다..."}
+{"id":"TM.inline.8d2c","ko":"{line}{line}{line}{line}{line}{line} 얼마 지나지 않아 강력한 마법이{line} 그대를 여행선 밖으로{line}{space:9}끌어당긴다..."}
+{"id":"TM.inline.8d93","ko":"{line}{line}{line}{line}{space:9}...잠시 후,{line}{space:7}그대 앞에 선 자는{line}{space:3}바로 사악한 몬데인이다!{line}{line}{line}{line}{space:7}행운을 빈다. 이제 결전이다!"}
+{"id":"TM.inline.8ee4","ko":"무기: "}
+{"id":"TM.inline.8f07","ko":": "}
+{"id":"TM.inline.8f19","ko":"대기"}
+{"id":"TM.inline.8f73","ko":"{indent}빗나갔다!"}
+{"id":"TM.inline.8f80","ko":"{indent}몬데인 명중! "}
+{"id":"TM.inline.8f98","ko":" 피해"}
+{"id":"TM.inline.9008","ko":"{indent}몬데인이 죽었다!"}
+{"id":"TM.inline.9022","ko":" ...과연 그럴까?"}
+{"id":"TM.inline.9034","ko":"{line}{line}{line}{line}{space:5}그대가 승리했다!"}
+{"id":"TM.inline.917e","ko":"북쪽"}
+{"id":"TM.inline.919e","ko":"동쪽"}
+{"id":"TM.inline.91c0","ko":"남쪽"}
+{"id":"TM.inline.91e0","ko":"서쪽"}
+{"id":"TM.inline.9208","ko":"{indent}그 주문은 다 썼다!"}
+{"id":"TM.inline.92a8","ko":" 실패!"}
+{"id":"TM.inline.92b7","ko":"{indent}쓸 수 없다!"}
+{"id":"TM.inline.92d9","ko":": "}
+{"id":"TM.inline.92e4","ko":"대기"}
+{"id":"TM.inline.92fd","ko":"{indent}빗나갔다!"}
+{"id":"TM.inline.9388","ko":"{indent}완료"}
+{"id":"TM.inline.9392","ko":": "}
+{"id":"TM.inline.939d","ko":"대기"}
+{"id":"TM.inline.93de","ko":"{indent}완료"}
+{"id":"TM.inline.93e8","ko":": "}
+{"id":"TM.inline.93f3","ko":"대기"}
+{"id":"TM.inline.942c","ko":"{indent}완료"}
+{"id":"TM.inline.947d","ko":"{indent}\"인테르피키오 눈크!\"{indent}주문 때문에 오히려 녀석의 힘이{indent}더 세진 듯하다!"}
+{"id":"TM.inline.94fe","ko":"...여긴 아무것도 없는데!?!"}
+{"id":"TM.inline.955a","ko":"..."}
+{"id":"TM.inline.956a","ko":" 피해"}
+{"id":"TM.inline.9588","ko":"{indent}보석이 파괴됐다!"}
+{"id":"TM.inline.95b1","ko":"{indent}보석이 사라지자{indent}몬데인을 감싸던 마력이{indent}눈에 띄게 약해진 듯하다."}
+{"id":"TM.inline.960b","ko":"...아무래도{indent}저자가 사악한 보석을{indent}만드는 중인 것 같다?!"}
+{"id":"TM.inline.963f","ko":"{indent}허용되지 않는다!"}
+{"id":"TM.inline.965d","ko":"...저자가 지켜보고 있다.{indent}그건 어리석은 짓이다!"}
+{"id":"TM.inline.968a","ko":"...몬데인은{indent}협상할 생각이 없다!"}
+{"id":"TM.inline.971e","ko":"막혔다!"}
+{"id":"TM.inline.973b","ko":"{indent}화상! "}
+{"id":"TM.inline.9781","ko":"점"}
+{"id":"TM.inline.9850","ko":"기묘한 주문 소리가 들린다{line}{glyph:0e}"}
+{"id":"TM.inline.9976","ko":"몬데인이 공격한다!{indent}"}
+{"id":"TM.inline.99b1","ko":"빗나갔다!{line}{glyph:0e}"}
+{"id":"TM.inline.99e7","ko":"몬데인의 주문: "}
+{"id":"TM.inline.9a15","ko":"마법 화살!{indent}"}
+{"id":"TM.inline.9a5b","ko":"정신 파괴!{indent}"}
+{"id":"TM.inline.9a7e","ko":"명중! 능력치가 떨어진다.{line}{glyph:0e}"}
+{"id":"TM.inline.9abf","ko":"빗나갔다!{line}{glyph:0e}"}
+{"id":"TM.inline.9acd","ko":"초능력 충격!{indent}"}
+{"id":"TM.inline.9b15","ko":"명중! "}
+{"id":"TM.inline.9b27","ko":" 피해"}
+{"id":"TM.inline.9b61","ko":"{indent}그대는 죽었다!"}
+{"id":"TM.inline.9b7f","ko":"{line}{line} 그대는 마법사 몬데인에게{line}     패배했다!{line}{line}{line}  우주는 멸망할 운명이다!!"}
+{"id":"MI.U1.inline.7dd3","ko":"{fresh}"}
+{"id":"MI.U1.inline.7de8","ko":" 디스크를 넣으시오"}
+{"id":"MI.U1.inline.82af","ko":"뭐라고?"}
+{"id":"MI.U1.inline.8337","ko":"생명력{line}식량{line}경험치{line}소지금"}
+{"id":"MI.U1.inline.83eb","ko":"{fresh}흠... 효과가 없나?"}
+{"id":"MI.U1.inline.851e","ko":"{glyph:0e} 장비 선택 {glyph:18}"}
+{"id":"MI.U1.inline.8552","ko":"{key:item}) "}
+{"id":"MI.U1.inline.85bc","ko":"{glyph:0e} 소지품 {glyph:18}{line}{line}이름: "}
+{"id":"MI.U1.inline.85da","ko":"{line}레벨 "}
+{"id":"MI.U1.inline.8603","ko":"여성 "}
+{"id":"MI.U1.inline.8609","ko":"{sex:male}"}
+{"id":"MI.U1.inline.865d","ko":"동화.............."}
+{"id":"MI.U1.inline.8682","ko":"은화.............."}
+{"id":"MI.U1.inline.86a1","ko":"금화............."}
+{"id":"MI.U1.inline.8792","ko":"다음"}
+{"id":"MI.U1.inline.87fa","ko":"{fresh}계속하려면 스페이스 키: "}
+{"id":"MI.U1.inline.8852","ko":" 끔"}
+{"id":"MI.U1.inline.8868","ko":" 켬"}
+{"id":"MI.U1.inline.8876","ko":", 그대는 죽었다."}
+{"id":"TM.restart","ko":"다시 시작하려면 Control-RESET을 누르시오."}
+{"id":"MAKE.INDATA.frame.0","ko":"ORIGIN 제공"}
+{"id":"MAKE.INDATA.frame.1","ko":"베스트셀러 컴퓨터 롤플레잉 게임\n새로운 판으로 돌아오다..."}
+{"id":"MAKE.INDATA.frame.2","ko":"로드 브리티시의 판타지 걸작\n그 원작을 만나다..."}
+{"id":"MAKE.INDATA.frame.3","ko":"...가장 어두운 지하 미궁에서\n깊은 우주까지!"}
+{"id":"MAKE.INDATA.frame.4","ko":"울티마 I"}
+{"id":"MAKE.INDATA.logo","ko":"ORIGIN SYSTEMS INC."}
+{"id":"NIF.ending","ko":"은빛 번개가 비처럼 쏟아지며 몬데인의 죽음을 알린다.\n마법사가 숨을 거두며 내지른 비명에 깃든 마력이\n귓전에 울린다. 그대가 피한 수많은 운명이\n머릿속을 스쳐 지나간다.\n한순간에 천 년이 흐르고\n그대는 기묘한 잠에 빠져든다.\n\n눈을 뜨니 낯선 곳이다.\n벨벳 옷을 입은 위엄 있는 청년이\n그대를 부축해 일으켜 세운다.\n눈앞에는 수천 명이 존경에 찬 눈길로\n그대를 바라보고 있다.\n\n\"용사여, 그대가 몸을 아끼지 않고 용맹을 떨쳐\n우리 백성을 구했도다.\n우리의 감사만으로 그대가 살아가기에 부족하다면,\n나 로드 브리티시가 여기서 명하노니\n이제부터 영원히 소사리아 온 나라가\n그대를 섬기리라.\n그리되게 하라.\""}

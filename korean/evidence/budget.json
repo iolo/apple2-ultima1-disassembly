@@ -1,0 +1,606 @@
+{
+  "failures": [],
+  "font": {
+    "source": {
+      "family": "GalmuriMono7",
+      "upstream": "https://github.com/quiple/galmuri",
+      "revision": "71e1cacf1437a11220307120e63e30bc275312d4",
+      "license": "SIL Open Font License 1.1",
+      "files": {
+        "GalmuriMono7.bdf": "089d8f9cbb4f037d39f136e23827caed7001f9cf1153de5c8069835e768709a4",
+        "LICENSE.txt": "86a3ee9495f942f0243f18c103da9faca27adb88142613edb8bb852e56c892c1"
+      }
+    },
+    "cell": [
+      7,
+      8
+    ],
+    "covered": 556,
+    "live": 540,
+    "packed": 4320,
+    "mapping_bytes": 0,
+    "mapping": "implicit glyph ordinal, host map only",
+    "punctuation": [
+      "!",
+      "\"",
+      "#",
+      "(",
+      ")",
+      "+",
+      ",",
+      "-",
+      ".",
+      "/",
+      ":",
+      "?"
+    ]
+  },
+  "trial_link": {
+    "select": {
+      "start": 32980,
+      "bytes": 64
+    },
+    "inline": {
+      "start": 33049,
+      "bytes": 34
+    },
+    "body": {
+      "start": 30680,
+      "bytes": 87
+    },
+    "glyph": {
+      "start": 31664,
+      "bytes": 232
+    },
+    "install": {
+      "start": 35261,
+      "bytes": 144
+    },
+    "finale": {
+      "start": 43281,
+      "bytes": 124
+    }
+  },
+  "messages": {
+    "count": 786,
+    "payload": 8348,
+    "headers": 814,
+    "peak_growth": 7,
+    "references": 84,
+    "redirects": 28,
+    "original": 13361,
+    "longest": 199,
+    "decode_buffer": 0,
+    "unused_fragments": {
+      "GEN": 203,
+      "OUT": 317,
+      "TWN": 936,
+      "CAS": 465,
+      "DNG": 202,
+      "SPA": 318,
+      "TM": 483,
+      "MI.U1": 254
+    }
+  },
+  "revision": "9dace43ea6adb9c95b3350972279ae55e3a47e2ec00ac117e4b6d549049499b9",
+  "disk": {
+    "files": {
+      "MAPCHARS": {
+        "eof": 1024,
+        "before": 1024,
+        "data": 2,
+        "index": 1,
+        "added": 0
+      },
+      "TCMAPS": {
+        "eof": 7660,
+        "before": 7660,
+        "data": 15,
+        "index": 1,
+        "added": 0
+      },
+      "OUT": {
+        "eof": 5230,
+        "before": 5230,
+        "data": 11,
+        "index": 1,
+        "added": 0
+      },
+      "DNG": {
+        "eof": 10051,
+        "before": 10051,
+        "data": 20,
+        "index": 1,
+        "added": 0
+      },
+      "TWN": {
+        "eof": 8461,
+        "before": 8461,
+        "data": 17,
+        "index": 1,
+        "added": 0
+      },
+      "CAS": {
+        "eof": 5524,
+        "before": 5524,
+        "data": 11,
+        "index": 1,
+        "added": 0
+      },
+      "SPA": {
+        "eof": 9930,
+        "before": 9930,
+        "data": 20,
+        "index": 1,
+        "added": 0
+      },
+      "GEN": {
+        "eof": 8932,
+        "before": 8932,
+        "data": 18,
+        "index": 1,
+        "added": 0
+      },
+      "NIF": {
+        "eof": 7680,
+        "before": 7680,
+        "data": 15,
+        "index": 1,
+        "added": 0
+      },
+      "TM": {
+        "eof": 8247,
+        "before": 8123,
+        "data": 17,
+        "index": 1,
+        "added": 1
+      },
+      "STUPH": {
+        "eof": 6144,
+        "before": 6144,
+        "data": 12,
+        "index": 1,
+        "added": 0
+      },
+      "MAKE.INDATA": {
+        "eof": 13877,
+        "before": 13877,
+        "data": 28,
+        "index": 1,
+        "added": 0
+      },
+      "U1.INTRO": {
+        "eof": 2469,
+        "before": 2469,
+        "data": 5,
+        "index": 1,
+        "added": 0
+      },
+      "MI.U1": {
+        "eof": 10765,
+        "before": 6589,
+        "data": 22,
+        "index": 1,
+        "added": 9
+      },
+      "U1.SYSTEM": {
+        "eof": 1682,
+        "before": 1682,
+        "data": 4,
+        "index": 1,
+        "added": 0
+      },
+      "PRODOS": {
+        "eof": 14848,
+        "before": 14848,
+        "data": 29,
+        "index": 1,
+        "added": 0
+      }
+    },
+    "entries": 16,
+    "directory_blocks": 4,
+    "boot": 2,
+    "bitmap": 1,
+    "blocks": 280,
+    "used": 269,
+    "free": 11,
+    "headroom": 5632
+  },
+  "ram": {
+    "physical_write_evidence": "korean/writes.json",
+    "unique_bytes_by_phase": {
+      "boot": {
+        "main_peak_writes": 32700,
+        "aux_peak_writes": 517
+      },
+      "open:U1.SYSTEM": {
+        "main_peak_writes": 5671,
+        "aux_peak_writes": 2
+      },
+      "open:U1.INTRO": {
+        "main_peak_writes": 4384,
+        "aux_peak_writes": 0
+      },
+      "open:MAKE.INDATA": {
+        "main_peak_writes": 40631,
+        "aux_peak_writes": 0
+      },
+      "open:MI.U1": {
+        "main_peak_writes": 8502,
+        "aux_peak_writes": 0
+      },
+      "open:STUPH": {
+        "main_peak_writes": 17726,
+        "aux_peak_writes": 0
+      },
+      "open:GEN": {
+        "main_peak_writes": 10803,
+        "aux_peak_writes": 0
+      },
+      "play:GEN": {
+        "main_peak_writes": 9353,
+        "aux_peak_writes": 536,
+        "stack_peak": 29,
+        "stack_extra_bound": 24,
+        "stack_headroom": 203
+      },
+      "open:/U1.PLAYER/U1.VARS": {
+        "main_peak_writes": 21156,
+        "aux_peak_writes": 7
+      },
+      "write:/U1.PLAYER/U1.VARS": {
+        "main_peak_writes": 14588,
+        "aux_peak_writes": 0
+      },
+      "open:OUT": {
+        "main_peak_writes": 7696,
+        "aux_peak_writes": 1559
+      },
+      "open:/RAM/OUT": {
+        "main_peak_writes": 8295,
+        "aux_peak_writes": 7
+      },
+      "write:/RAM/OUT": {
+        "main_peak_writes": 10522,
+        "aux_peak_writes": 7191
+      },
+      "play:OUT": {
+        "main_peak_writes": 23495,
+        "aux_peak_writes": 7,
+        "stack_peak": 32,
+        "stack_extra_bound": 24,
+        "stack_headroom": 200
+      },
+      "open:TWN": {
+        "main_peak_writes": 10926,
+        "aux_peak_writes": 1559
+      },
+      "open:/RAM/TWN": {
+        "main_peak_writes": 1245,
+        "aux_peak_writes": 7
+      },
+      "write:/RAM/TWN": {
+        "main_peak_writes": 10522,
+        "aux_peak_writes": 10263
+      },
+      "play:TWN": {
+        "main_peak_writes": 862,
+        "aux_peak_writes": 7,
+        "stack_peak": 33,
+        "stack_extra_bound": 24,
+        "stack_headroom": 199
+      },
+      "open:TCMAPS": {
+        "main_peak_writes": 10131,
+        "aux_peak_writes": 1559
+      },
+      "open:/RAM/TCMAPS": {
+        "main_peak_writes": 1248,
+        "aux_peak_writes": 7
+      },
+      "write:/RAM/TCMAPS": {
+        "main_peak_writes": 2459,
+        "aux_peak_writes": 9239
+      },
+      "open:MAPCHARS": {
+        "main_peak_writes": 3499,
+        "aux_peak_writes": 1559
+      },
+      "open:/RAM/MAPCHARS": {
+        "main_peak_writes": 1250,
+        "aux_peak_writes": 7
+      },
+      "write:/RAM/MAPCHARS": {
+        "main_peak_writes": 11737,
+        "aux_peak_writes": 2583
+      },
+      "open:CAS": {
+        "main_peak_writes": 7989,
+        "aux_peak_writes": 1559
+      },
+      "open:/RAM/CAS": {
+        "main_peak_writes": 1245,
+        "aux_peak_writes": 7
+      },
+      "write:/RAM/CAS": {
+        "main_peak_writes": 10522,
+        "aux_peak_writes": 7191
+      },
+      "play:CAS": {
+        "main_peak_writes": 863,
+        "aux_peak_writes": 7,
+        "stack_peak": 33,
+        "stack_extra_bound": 24,
+        "stack_headroom": 199
+      },
+      "open:DNG": {
+        "main_peak_writes": 12516,
+        "aux_peak_writes": 1559
+      },
+      "open:/RAM/DNG": {
+        "main_peak_writes": 1245,
+        "aux_peak_writes": 7
+      },
+      "write:/RAM/DNG": {
+        "main_peak_writes": 3576,
+        "aux_peak_writes": 11799
+      },
+      "play:DNG": {
+        "main_peak_writes": 10539,
+        "aux_peak_writes": 7,
+        "stack_peak": 32,
+        "stack_extra_bound": 24,
+        "stack_headroom": 200
+      },
+      "open:SPA": {
+        "main_peak_writes": 12395,
+        "aux_peak_writes": 1559
+      },
+      "open:/RAM/SPA": {
+        "main_peak_writes": 1245,
+        "aux_peak_writes": 7
+      },
+      "write:/RAM/SPA": {
+        "main_peak_writes": 10522,
+        "aux_peak_writes": 11799
+      },
+      "play:SPA": {
+        "main_peak_writes": 1337,
+        "aux_peak_writes": 7,
+        "stack_peak": 32,
+        "stack_extra_bound": 24,
+        "stack_headroom": 200
+      },
+      "open:TM": {
+        "main_peak_writes": 10586,
+        "aux_peak_writes": 1559
+      },
+      "open:/RAM/TM": {
+        "main_peak_writes": 1244,
+        "aux_peak_writes": 7
+      },
+      "write:/RAM/TM": {
+        "main_peak_writes": 10521,
+        "aux_peak_writes": 9751
+      },
+      "play:TM": {
+        "main_peak_writes": 7919,
+        "aux_peak_writes": 0,
+        "stack_peak": 40,
+        "stack_extra_bound": 24,
+        "stack_headroom": 192
+      },
+      "open:NIF": {
+        "main_peak_writes": 26477,
+        "aux_peak_writes": 0
+      }
+    },
+    "protected_half_open": [
+      [
+        50176,
+        53248
+      ],
+      [
+        30680,
+        30769
+      ],
+      [
+        31664,
+        32204
+      ],
+      [
+        32980,
+        33045
+      ],
+      [
+        33049,
+        33092
+      ],
+      [
+        1024,
+        1144
+      ],
+      [
+        1152,
+        1272
+      ],
+      [
+        1280,
+        1400
+      ],
+      [
+        1408,
+        1528
+      ],
+      [
+        1536,
+        1656
+      ],
+      [
+        1664,
+        1784
+      ],
+      [
+        1792,
+        1912
+      ],
+      [
+        1920,
+        2040
+      ],
+      [
+        29880,
+        29907
+      ],
+      [
+        29972,
+        29984
+      ],
+      [
+        34085,
+        34091
+      ],
+      [
+        30065,
+        30076
+      ]
+    ],
+    "overlays": {
+      "GEN": {
+        "start": 35158,
+        "limit": 46848,
+        "available": 11690,
+        "required": 8932,
+        "headroom": 2758
+      },
+      "OUT": {
+        "start": 35158,
+        "limit": 43264,
+        "available": 8106,
+        "required": 5230,
+        "headroom": 2876
+      },
+      "TWN": {
+        "start": 35158,
+        "limit": 45056,
+        "available": 9898,
+        "required": 8461,
+        "headroom": 1437
+      },
+      "CAS": {
+        "start": 35158,
+        "limit": 45056,
+        "available": 9898,
+        "required": 5524,
+        "headroom": 4374
+      },
+      "DNG": {
+        "start": 35158,
+        "limit": 45209,
+        "available": 10051,
+        "required": 10051,
+        "headroom": 0
+      },
+      "SPA": {
+        "start": 35158,
+        "limit": 45088,
+        "available": 9930,
+        "required": 9930,
+        "headroom": 0
+      },
+      "TM": {
+        "start": 35158,
+        "limit": 43520,
+        "available": 8362,
+        "required": 8247,
+        "headroom": 115
+      }
+    },
+    "installation": {
+      "start": 28672,
+      "limit": 46848,
+      "required": 10765,
+      "headroom": 7411
+    },
+    "gameplay": {
+      "resident": [
+        28672,
+        35158
+      ],
+      "resident_bytes": 6486,
+      "zp_new": 0,
+      "stack_extra_bound": 24,
+      "text_holes_reserved": 64,
+      "tiles": [
+        45056,
+        46080
+      ],
+      "town_castle_map": [
+        46080,
+        46848
+      ],
+      "stuph": [
+        2048,
+        8192
+      ],
+      "hgr": [
+        8192,
+        24576
+      ],
+      "map": [
+        24576,
+        28672
+      ],
+      "loader_prodos": [
+        46848,
+        49152
+      ],
+      "aux_reserved": 65536,
+      "aux_requested": 0,
+      "LC1_reserved": 4096,
+      "common_reserved": 8192,
+      "font": {
+        "LC2": [
+          3072,
+          3072
+        ],
+        "text": [
+          960,
+          960
+        ],
+        "resident": [
+          292,
+          288
+        ]
+      }
+    },
+    "phase_ownership": {
+      "boot": "English until MI.U1, no additional storage",
+      "install": "MI.U1 transient extension consumed after HOME before GEN",
+      "cache": "hit and miss use existing /RAM, no new cached files",
+      "play": "resident + one overlay + LC2 + inactive text screen, no auxiliary allocation",
+      "save_reload": "play plus original 458-byte record, GEN stages at $6000",
+      "scroll": "NIF stages $2000-$7fff while suspended bytes reside in TM scratch"
+    },
+    "finale": {
+      "available": 2560,
+      "required": 2304,
+      "headroom": 256,
+      "suspended": [
+        30464,
+        32768
+      ],
+      "save": [
+        43520,
+        45824
+      ],
+      "scratch_boundary": 46080
+    },
+    "bitmaps": {
+      "intro": 6665,
+      "ending": 7680,
+      "extra": 0
+    }
+  }
+}

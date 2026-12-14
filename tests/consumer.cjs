@@ -27,6 +27,17 @@ function word(p, v) {
   m[p] = v
   m[p + 1] = v >> 8
 }
+if (process.argv[3] === 'korean') {
+  require('./korean.cjs')({
+    run,
+    load,
+    m,
+    s,
+    worker: require('../tools/emulator.cjs').worker,
+    folder: process.argv[2],
+  })
+  process.exit()
+}
 load('MAKE.INDATA', 0x1e00)
 run(0x1f17, 0x1f3c)
 output.title = m[0x2000 + 7 * 1024 + 7 * 128 + 80 + 39]

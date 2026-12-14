@@ -15,7 +15,10 @@ NEW += ["1:20", "1:41", "1:41", "1:41", "1:55", "1:0d", "12:59", "5:42"]
 LOAD = START + ["10:42"]
 RUNS = {
     "create": (NEW, [25, 35, 37, 44, 45, 48, 50, 62, 67]),
-    "title": (["30","10","10","10","10","10:20","10:42"], [30,40,50,60,70,80,90]),
+    "title": (
+        ["30", "10", "10", "10", "10", "10:20", "10:42"],
+        [30, 40, 50, 60, 70, 80, 90],
+    ),
     "save": (LOAD + ["1:15", "10:51"], [45, 46, 56]),
     "reload": (LOAD, [45]),
     "town": (LOAD + ["0.6:0b"] + ["0.6:08"] * 10 + ["10:45"], [61.6]),
@@ -31,7 +34,7 @@ def save_data(path):
     )
 
 
-def session(folder, game, player, events, times):
+def session(folder, game, player, events, times, *, case=None):
     folder.mkdir(parents=True)
     media = folder / "game.dsk"
     shutil.copyfile(game, media)
@@ -65,9 +68,12 @@ def session(folder, game, player, events, times):
         ("GEN", "8956"),
         ("/RAM/OUT", "8956"),
     ]
+    if case == "error":
+        expected.pop()  # No OUT dispatch with an empty player disk.
     expected += {
+        "error": [("GEN", "8a33")],
         "create": [("GEN", "8ac3")],
-        "title": [("MAKE.INDATA","dfd")],
+        "title": [("MAKE.INDATA", "dfd")],
         "save": [("/RAM/OUT", "92ca")],
         "reload": [("/U1.PLAYER/U1.VARS", "8a5b")],
         "town": [("/RAM/TWN", "8956"), ("/RAM/MAPCHARS", "a1ae")],
@@ -79,7 +85,7 @@ def session(folder, game, player, events, times):
             ("/RAM/TM", "8956"),
             ("NIF", "90d9"),
         ],
-    }[folder.name]
+    }[case or folder.name]
     for module, pc in expected:
         if not any(row[1:3] == [module, pc] for row in trace):
             raise RuntimeError(f"Missing {module} at ${pc} in {folder}")
@@ -140,7 +146,7 @@ def main():
                 raise ValueError("Wrong entrance")
         if runs[0] != runs[1]:
             raise ValueError(f"Checkpoint mismatch in {case}")
-        for item in ["events.log", "trace.json", "saved.woz"]:
+        for item in ["events.log", "trace.json", "display.json", "saved.woz"]:
             subprocess.run(
                 [
                     "cmp",
