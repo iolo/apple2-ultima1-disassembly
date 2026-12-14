@@ -1,0 +1,15 @@
+You are at sea
+You are in the lands~of\x20
+You are in the woods
+You can't walk on water!
+Mountains are impassable!
+Aircars can't pass woods!
+s like water!
+~~~\x7f\x07The sign reads:~~\x7f\x04"GO EAST TO GO EAST!"
+~~~\x7f\x05The grave is marked:~~\x7f\x09"VAE VICTIS"
+~~~\x7f\x07The sign reads:~~\x7f\x06"OMNIA MUTANTUR!"
+~~\x7f\x07The sign reads:~~\x7f\x07"ULTIMA THULE!"~~\x7f\x02The sky grows dark, and a~\x7f\x02strong magic engulfs you!
+~~~\x7f\x08A sign reads:~~\x7f\x02"FORTES FORTUNA ADIUVAT!"
+\x7f\x08On a pedestal,~\x7f\x05these words appear:~~\x7f\x03"MY NAME IS OZYMANDIAS,~\x7f\x08KING OF KINGS:~\x7f\x06LOOK ON MY WORKS,~\x7f\x03YE MIGHTY, AND DESPAIR!"~~\x7f\x03Nothing beside remains.~\x7f\x02You feel a strange force!
+~~~~\x7f\x03You feel a strong magic~\x7f\x07surrounding you!
+~~~\x7f\x04You hear someone say,~~ "TURRIS-SCIENTIA-MAGNOPERE"

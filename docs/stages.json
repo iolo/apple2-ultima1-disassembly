@@ -1,0 +1,215 @@
+[
+  {
+    "promoted": [
+      "U1.SYSTEM"
+    ],
+    "temporary": [
+      "CAS",
+      "DNG",
+      "GEN",
+      "MAKE.INDATA",
+      "MAPCHARS",
+      "MI.U1",
+      "NIF",
+      "OUT",
+      "SPA",
+      "STUPH",
+      "TCMAPS",
+      "TM",
+      "TWN",
+      "U1.INTRO"
+    ],
+    "case": "create",
+    "sha256": "d87e4d766267f29d371e297f4cabd0df3091e44188496009c781a9f922294b0e",
+    "screens": "61e5fca58870a2aa48e1758aea9f01d5a5da65b9180981ff9c198f9628d22ec2"
+  },
+  {
+    "promoted": [
+      "U1.INTRO"
+    ],
+    "temporary": [
+      "CAS",
+      "DNG",
+      "GEN",
+      "MAKE.INDATA",
+      "MAPCHARS",
+      "MI.U1",
+      "NIF",
+      "OUT",
+      "SPA",
+      "STUPH",
+      "TCMAPS",
+      "TM",
+      "TWN"
+    ],
+    "case": "create",
+    "sha256": "d87e4d766267f29d371e297f4cabd0df3091e44188496009c781a9f922294b0e",
+    "screens": "61e5fca58870a2aa48e1758aea9f01d5a5da65b9180981ff9c198f9628d22ec2"
+  },
+  {
+    "promoted": [
+      "MAKE.INDATA"
+    ],
+    "temporary": [
+      "CAS",
+      "DNG",
+      "GEN",
+      "MAPCHARS",
+      "MI.U1",
+      "NIF",
+      "OUT",
+      "SPA",
+      "STUPH",
+      "TCMAPS",
+      "TM",
+      "TWN"
+    ],
+    "case": "create",
+    "sha256": "d87e4d766267f29d371e297f4cabd0df3091e44188496009c781a9f922294b0e",
+    "screens": "61e5fca58870a2aa48e1758aea9f01d5a5da65b9180981ff9c198f9628d22ec2"
+  },
+  {
+    "promoted": [
+      "MI.U1"
+    ],
+    "temporary": [
+      "CAS",
+      "DNG",
+      "GEN",
+      "MAPCHARS",
+      "NIF",
+      "OUT",
+      "SPA",
+      "STUPH",
+      "TCMAPS",
+      "TM",
+      "TWN"
+    ],
+    "case": "create",
+    "sha256": "d87e4d766267f29d371e297f4cabd0df3091e44188496009c781a9f922294b0e",
+    "screens": "61e5fca58870a2aa48e1758aea9f01d5a5da65b9180981ff9c198f9628d22ec2"
+  },
+  {
+    "promoted": [
+      "STUPH"
+    ],
+    "temporary": [
+      "CAS",
+      "DNG",
+      "GEN",
+      "MAPCHARS",
+      "NIF",
+      "OUT",
+      "SPA",
+      "TCMAPS",
+      "TM",
+      "TWN"
+    ],
+    "case": "create",
+    "sha256": "d87e4d766267f29d371e297f4cabd0df3091e44188496009c781a9f922294b0e",
+    "screens": "61e5fca58870a2aa48e1758aea9f01d5a5da65b9180981ff9c198f9628d22ec2"
+  },
+  {
+    "promoted": [
+      "GEN"
+    ],
+    "temporary": [
+      "CAS",
+      "DNG",
+      "MAPCHARS",
+      "NIF",
+      "OUT",
+      "SPA",
+      "TCMAPS",
+      "TM",
+      "TWN"
+    ],
+    "case": "create",
+    "sha256": "d87e4d766267f29d371e297f4cabd0df3091e44188496009c781a9f922294b0e",
+    "screens": "61e5fca58870a2aa48e1758aea9f01d5a5da65b9180981ff9c198f9628d22ec2"
+  },
+  {
+    "promoted": [
+      "OUT"
+    ],
+    "temporary": [
+      "CAS",
+      "DNG",
+      "MAPCHARS",
+      "NIF",
+      "SPA",
+      "TCMAPS",
+      "TM",
+      "TWN"
+    ],
+    "case": "save",
+    "sha256": "d87e4d766267f29d371e297f4cabd0df3091e44188496009c781a9f922294b0e",
+    "screens": "eb0211e89a03d756821e9fadc001650cfc3d86b70d509eada73edc77b8ccc4e2"
+  },
+  {
+    "promoted": [
+      "TWN",
+      "TCMAPS",
+      "MAPCHARS"
+    ],
+    "temporary": [
+      "CAS",
+      "DNG",
+      "NIF",
+      "SPA",
+      "TM"
+    ],
+    "case": "town",
+    "sha256": "d87e4d766267f29d371e297f4cabd0df3091e44188496009c781a9f922294b0e",
+    "screens": "88eec62dd95195531c9187c9a7d1d2e50a80b8ff940a525d20cebcfe16194c79"
+  },
+  {
+    "promoted": [
+      "CAS"
+    ],
+    "temporary": [
+      "DNG",
+      "NIF",
+      "SPA",
+      "TM"
+    ],
+    "case": "castle",
+    "sha256": "d87e4d766267f29d371e297f4cabd0df3091e44188496009c781a9f922294b0e",
+    "screens": "e8652a4b0d25150b842987c201ec5603adeaddeb14fae9ebfec84e78ef347433"
+  },
+  {
+    "promoted": [
+      "DNG"
+    ],
+    "temporary": [
+      "NIF",
+      "SPA",
+      "TM"
+    ],
+    "case": "dungeon",
+    "sha256": "d87e4d766267f29d371e297f4cabd0df3091e44188496009c781a9f922294b0e",
+    "screens": "268860a8638d8c13c0e62c628c50083e1db7b78ee9141e0e215b20d09be306a7"
+  },
+  {
+    "promoted": [
+      "SPA"
+    ],
+    "temporary": [
+      "NIF",
+      "TM"
+    ],
+    "case": "injected",
+    "sha256": "d87e4d766267f29d371e297f4cabd0df3091e44188496009c781a9f922294b0e",
+    "screens": "30538e98893005cf8bdfa90a5b9a5a150a7f1f21a13dde2b1e53458a8699ec3e"
+  },
+  {
+    "promoted": [
+      "TM",
+      "NIF"
+    ],
+    "temporary": [],
+    "case": "injected",
+    "sha256": "d87e4d766267f29d371e297f4cabd0df3091e44188496009c781a9f922294b0e",
+    "screens": "30538e98893005cf8bdfa90a5b9a5a150a7f1f21a13dde2b1e53458a8699ec3e"
+  }
+]

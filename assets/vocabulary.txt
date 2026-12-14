@@ -1,0 +1,110 @@
+lizard
+human
+elf
+dwarf
+bobbit
+hands
+dagger
+mace
+axe
+rope & spikes
+sword
+great sword
+bow & arrows
+amulet
+wand
+staff
+triangle
+pistol
+light sword
+phazor
+blaster
+hands
+dagger
+mace
+axe
+rope
+sword
+g sword
+bow
+amulet
+wand
+staff
+triangle
+pistol
+l sword
+phazor
+blaster
+Hit points
+Strength
+Agility
+Stamina
+Charisma
+Wisdom
+Intelligence
+Gold
+Race
+Type
+Prayer
+Open
+Unlock
+Magic Missile
+Steal
+Ladder Down
+Ladder Up
+Blink
+Create
+Destroy
+Kill
+skin
+leather armour
+chain mail
+plate mail
+vacuum suit
+reflect suit
+peasant
+fighter
+cleric
+wizard
+thief
+foot
+horse
+cart
+raft
+frigate
+aircar
+shuttle
+phantom
+star cruiser
+battle base
+time machine
+North
+South
+East
+West
+Pass
+Accelerator
+Attack\x20
+Board\x20
+Cast\x20
+Drop
+Enter
+Fire\x20
+Get
+HyperJump
+Inform and search
+K-limb
+Noise
+Open
+Quit- saving game...
+Ready Weapon,Armour,Spell:\x20
+Steal
+Transact
+Unlock
+View
+X-it
+Ztats
+Red Gem
+Green Gem
+Blue Gem
+White Gem
